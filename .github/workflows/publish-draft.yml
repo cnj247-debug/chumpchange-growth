@@ -13,7 +13,7 @@ permissions:
   contents: write
 concurrency:
   group: growth-commit
-  cancel-in-progress: false
+  queue: max   # let runs wait in line instead of cancelling each other
 jobs:
   publish:
     runs-on: ubuntu-latest
