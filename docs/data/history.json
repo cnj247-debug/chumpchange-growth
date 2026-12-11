@@ -1,0 +1,25 @@
+{
+  "audit": [
+    {
+      "date": "2026-12-10",
+      "score": 35,
+      "high": 0,
+      "medium": 15,
+      "low": 5
+    },
+    {
+      "date": "2026-12-10",
+      "score": 35,
+      "high": 0,
+      "medium": 15,
+      "low": 5
+    },
+    {
+      "date": "2026-12-10",
+      "score": 35,
+      "high": 0,
+      "medium": 15,
+      "low": 5
+    }
+  ]
+}

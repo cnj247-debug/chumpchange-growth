@@ -1,0 +1,35 @@
+name: Update dashboard
+# Publishes docs/ to GitHub Pages after any job finishes (pushes made by a
+# workflow's GITHUB_TOKEN don't trigger other workflows, so we listen for
+# workflow_run instead), plus whenever you push or tap Run.
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**']
+  workflow_run:
+    workflows: ["Site audit", "Keyword finder", "Blog draft", "Social posts", "Reddit finder", "Publish draft"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v4

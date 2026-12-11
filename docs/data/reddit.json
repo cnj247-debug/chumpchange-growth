@@ -1,0 +1,78 @@
+{
+  "generated": "2026-12-10T23:34:23Z",
+  "status": "blocked",
+  "mode": null,
+  "calls": 3,
+  "ok_calls": 0,
+  "errors": [
+    "json /r/SweepstakesCasino/search 403",
+    "rss /r/SweepstakesCasino/search 404",
+    "json /r/sweepstakes/search 403",
+    "rss /r/sweepstakes/search 429",
+    "json /r/SweepstakesCasinos/search 403",
+    "rss /r/SweepstakesCasinos/search 429"
+  ],
+  "ai_replies": false,
+  "threads": [],
+  "search_links": [
+    {
+      "label": "All of Reddit: “free sweeps coins” (newest)",
+      "url": "https://www.reddit.com/search/?q=free+sweeps+coins&sort=new&t=week"
+    },
+    {
+      "label": "All of Reddit: “no deposit sweepstakes” (newest)",
+      "url": "https://www.reddit.com/search/?q=no+deposit+sweepstakes&sort=new&t=week"
+    },
+    {
+      "label": "All of Reddit: “sweepstakes casino legit” (newest)",
+      "url": "https://www.reddit.com/search/?q=sweepstakes+casino+legit&sort=new&t=week"
+    },
+    {
+      "label": "All of Reddit: “best sweepstakes casino” (newest)",
+      "url": "https://www.reddit.com/search/?q=best+sweepstakes+casino&sort=new&t=week"
+    },
+    {
+      "label": "All of Reddit: “sweeps cash redeem” (newest)",
+      "url": "https://www.reddit.com/search/?q=sweeps+cash+redeem&sort=new&t=week"
+    },
+    {
+      "label": "All of Reddit: “social casino free sc” (newest)",
+      "url": "https://www.reddit.com/search/?q=social+casino+free+sc&sort=new&t=week"
+    },
+    {
+      "label": "All of Reddit: “sweepstakes casino list” (newest)",
+      "url": "https://www.reddit.com/search/?q=sweepstakes+casino+list&sort=new&t=week"
+    },
+    {
+      "label": "r/SweepstakesCasino newest posts",
+      "url": "https://www.reddit.com/r/SweepstakesCasino/new/"
+    },
+    {
+      "label": "r/sweepstakes newest posts",
+      "url": "https://www.reddit.com/r/sweepstakes/new/"
+    },
+    {
+      "label": "r/SweepstakesCasinos newest posts",
+      "url": "https://www.reddit.com/r/SweepstakesCasinos/new/"
+    },
+    {
+      "label": "r/socialcasino newest posts",
+      "url": "https://www.reddit.com/r/socialcasino/new/"
+    },
+    {
+      "label": "r/beermoney newest posts",
+      "url": "https://www.reddit.com/r/beermoney/new/"
+    }
+  ],
+  "templates": {
+    "legit": "Real talk: the ones I trust are the ones with a clear sweepstakes rules page, a US/registered company behind them, and actual redemption proof from players. I keep a free list of 67 sweeps casinos with who owns each one, min redemption, and how fast they pay: https://chumpchange.win/casinos.html (it's my site, no purchase needed for any of it). Whatever you pick, do KYC early so your first redeem isn't a damn waiting game.",
+    "redeem": "Most sweeps casinos make you verify ID (KYC) before your first redemption, and the minimum is usually 50-100 SC for cash. Do the verification BEFORE you hit the minimum so you're not stuck waiting. I track min redemption + payout speed for each site here if it helps: https://chumpchange.win/casinos.html (my site, free, no signup).",
+    "nodeposit": "You don't have to spend a dime: almost every sweeps casino gives free SC just for signing up + daily login bonuses, and they all have a free mail-in (AMOE) option by law. I keep a free list of the no-deposit signup bonuses, sorted by how much free SC you get: https://chumpchange.win/casinos.html (full disclosure, it's my site; some links are referrals). Stack the free ones and never chase losses.",
+    "list": "Depends what you care about: free SC on signup, fast redemptions, or daily bonuses. I made a free directory of 67 sweeps casinos you can sort by free SC and rating: https://chumpchange.win/casinos.html (my site, some links are referrals, nothing to buy). Check the restricted-states list before you sign up anywhere.",
+    "legal": "Sweeps casinos are legal in most states because no purchase is necessary, but a bunch of states block them (CA, NY, NJ, MI, WA, NV, ID, MT, CT and more, and the list keeps changing). Each site's terms list the restricted states. I keep a running list on https://chumpchange.win/learn.html (my site, free). Double check the casino's own rules before you play.",
+    "general": "If you're into sweeps casinos, I keep a free list of 67 of them with their no-deposit signup bonuses, min redemption and payout speed: https://chumpchange.win/casinos.html (my site, some links are referrals, nothing to buy). Hope it helps!"
+  },
+  "seen_ids": [],
+  "rules": "Post by hand only. Read each subreddit's rules first (many ban self-promo links; then answer without the link). Never post the same text twice. Disclose it's your site.",
+  "blocked_note": "Reddit refused anonymous requests from this server (json /r/SweepstakesCasino/search 403, rss /r/SweepstakesCasino/search 404, json /r/sweepstakes/search 403). Reddit blocks most cloud/datacenter IPs. The one-tap search links below still work on your phone, and the reply templates are ready to paste. Optional fix: add REDDIT_CLIENT_ID + REDDIT_CLIENT_SECRET repo secrets (free 'script' app at reddit.com/prefs/apps) and the bot switches to the official API."
+}

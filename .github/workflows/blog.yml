@@ -1,0 +1,34 @@
+name: Blog draft
+on:
+  schedule:
+    - cron: '0 12 * * 2'
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: 'Blog topic (leave empty = top keyword topic). Example: Is MyPrize legit? Honest review'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: growth-commit
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Blog draft
+        working-directory: scripts
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          TOPIC: ${{ github.event.inputs.topic }}
+        run: python blog.py
+      - name: Commit results
+        run: bash scripts/commit.sh "Blog draft"

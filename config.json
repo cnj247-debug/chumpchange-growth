@@ -1,0 +1,27 @@
+{
+  "site": "https://chumpchange.win",
+  "site_name": "Chump Change",
+  "github_owner": "cnj247-debug",
+  "growth_repo": "chumpchange-growth",
+  "live_repo": "ChumpChange",
+  "live_branch": "main",
+  "casino_data_url": "https://chumpchange.win/common.js",
+  "facebook_page": "",
+  "subreddits": [
+    "SweepstakesCasino",
+    "sweepstakes",
+    "SweepstakesCasinos",
+    "socialcasino",
+    "beermoney"
+  ],
+  "reddit_queries": [
+    "free sweeps coins",
+    "no deposit sweepstakes",
+    "sweepstakes casino legit",
+    "best sweepstakes casino",
+    "sweeps cash redeem",
+    "social casino free sc",
+    "sweepstakes casino list"
+  ],
+  "max_pages": 40
+}

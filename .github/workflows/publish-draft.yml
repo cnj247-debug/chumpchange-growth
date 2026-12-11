@@ -1,0 +1,75 @@
+name: Publish draft
+# One tap: turns an approved draft into a pull request on your live ChumpChange
+# repo. Nothing goes live until YOU merge that PR.
+# Needs repo secret CHUMPCHANGE_TOKEN (fine-grained token, ChumpChange repo only,
+# Contents + Pull requests: Read and write). Without it you get a ready-to-upload file instead.
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Draft slug (copy it from the Blog drafts tab)'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: growth-commit
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SLUG: ${{ github.event.inputs.slug }}
+      LIVE_REPO: ${{ github.repository_owner }}/ChumpChange
+      HAS_TOKEN: ${{ secrets.CHUMPCHANGE_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check out the live site repo
+        if: env.HAS_TOKEN == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.LIVE_REPO }}
+          token: ${{ secrets.CHUMPCHANGE_TOKEN }}
+          path: live
+      - name: Build publish-ready page
+        working-directory: scripts
+        run: |
+          mkdir -p ../live
+          LIVE_DIR=../live python publish.py
+      - name: Open pull request on ChumpChange
+        if: env.HAS_TOKEN == 'true'
+        working-directory: live
+        env:
+          GH_TOKEN: ${{ secrets.CHUMPCHANGE_TOKEN }}
+        run: |
+          SAFE=$(echo "$SLUG" | tr -cd 'a-z0-9-')
+          git config user.name "chump-growth-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "blog/$SAFE"
+          git add blog sitemap.xml
+          git commit -m "Add blog post: $SAFE"
+          git push -u origin "blog/$SAFE" --force
+          URL=$(gh pr create --repo "$LIVE_REPO" --base main --head "blog/$SAFE" \
+            --title "New blog post: $SAFE" \
+            --body "Adds \`blog/$SAFE.html\`, refreshes \`blog/index.html\` and adds both to \`sitemap.xml\`. Made by chumpchange-growth. Preview the draft first; merge to go live." 2>&1 || gh pr view "blog/$SAFE" --repo "$LIVE_REPO" --json url --jq .url)
+          echo "PR: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: No token? Hand over the files instead
+        if: env.HAS_TOKEN != 'true'
+        run: |
+          {
+            echo "### Your post is ready, but I can't open the pull request yet"
+            echo "Add the CHUMPCHANGE_TOKEN secret (see README) and run this again, OR download the **publish-ready** artifact below and upload \`blog/$SLUG.html\` + \`blog/index.html\` into a \`blog\` folder in your ChumpChange repo (Add file → Upload files)."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: publish-ready
+          path: |
+            live/blog
+            live/sitemap.xml
+          if-no-files-found: ignore
+      - name: Mark draft as sent
+        if: env.HAS_TOKEN == 'true'
+        run: bash scripts/commit.sh "Publish $SLUG"
