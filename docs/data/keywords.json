@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T23:37:28Z",
+  "generated": "2026-12-11T00:23:41Z",
   "seeds": 358,
-  "suggestions": 1090,
-  "new_this_week": 0,
+  "suggestions": 1091,
+  "new_this_week": 3,
   "volume_note": "Search volume: unknown. Google Autocomplete only shows that people DO search these, not how many. No free source gives real volumes, so none are invented here.",
   "topics": [
     {
@@ -60,7 +60,7 @@
       ],
       "score": 94,
       "has_referral": false,
-      "already_drafted": false,
+      "already_drafted": true,
       "volume": "unknown",
       "slug": "every-sweepstakes-casino-with-a-no-deposit-bonus-updated-list"
     },
@@ -102,13 +102,14 @@
         "social casino california",
         "sweepstakes casino california",
         "sweepstakes casino in alabama",
+        "sweepstakes casinos california",
         "sweepstakes casinos in florida",
         "sweepstakes casinos in texas",
         "sweepstakes casinos legal in florida",
         "sweepstakes casinos legal in texas",
         "will texas have casinos"
       ],
-      "score": 74,
+      "score": 76,
       "has_referral": false,
       "already_drafted": false,
       "volume": "unknown",
@@ -515,6 +516,33 @@
       "slug": "modo-promo-code-free-sweeps-coins"
     },
     {
+      "key": "crowncoins:review",
+      "casino": "crowncoins",
+      "casino_name": "Crown Coins",
+      "intent": "review",
+      "title": "Crown Coins review: the good, the bad, the broke",
+      "why": "Review searches are high-intent comparison traffic.",
+      "keywords": [
+        "crown coins casino review theplayoffs",
+        "crown coins casino reviews",
+        "crown coins casino reviews complaints",
+        "crown coins casino reviews complaints bbb",
+        "crown coins casino reviews complaints phone number",
+        "crown coins casino reviews complaints reddit",
+        "crown coins casino reviews reddit",
+        "crown coins review",
+        "crown coins review reddit",
+        "crown coins reviews",
+        "crown coins reviews complaints"
+      ],
+      "bonus": "2 SC",
+      "score": 26,
+      "has_referral": false,
+      "already_drafted": false,
+      "volume": "unknown",
+      "slug": "crown-coins-review-the-good-the-bad-the-broke"
+    },
+    {
       "key": "coinsbackcasino:promo",
       "casino": "coinsbackcasino",
       "casino_name": "CoinsBack Casino",
@@ -715,57 +743,6 @@
       "slug": "fortune-wins-promo-code-free-sweeps-coins"
     },
     {
-      "key": "general:redeem",
-      "casino": null,
-      "casino_name": null,
-      "intent": "redeem",
-      "title": "Sweepstakes casinos that actually pay out: redemption guide",
-      "why": "Broad money keyword for the whole directory; one strong hub page can pull long-tail traffic for all 67 casinos.",
-      "keywords": [
-        "do casino apps pay real money",
-        "louisiana sweepstakes casino real money",
-        "social casino real money",
-        "sweeps coins casino real money",
-        "sweepstakes casino alabama real money",
-        "sweepstakes casino florida real money",
-        "sweepstakes casino real money south africa",
-        "sweepstakes casino real money usa",
-        "sweepstakes casinos online real money",
-        "sweepstakes casinos with instant cashout"
-      ],
-      "score": 24,
-      "has_referral": false,
-      "already_drafted": false,
-      "volume": "unknown",
-      "slug": "sweepstakes-casinos-that-actually-pay-out-redemption-guide"
-    },
-    {
-      "key": "crowncoins:review",
-      "casino": "crowncoins",
-      "casino_name": "Crown Coins",
-      "intent": "review",
-      "title": "Crown Coins review: the good, the bad, the broke",
-      "why": "Review searches are high-intent comparison traffic.",
-      "keywords": [
-        "crown coins casino review theplayoffs",
-        "crown coins casino reviews",
-        "crown coins casino reviews complaints",
-        "crown coins casino reviews complaints bbb",
-        "crown coins casino reviews complaints phone number",
-        "crown coins casino reviews complaints reddit",
-        "crown coins casino reviews reddit",
-        "crown coins review",
-        "crown coins review reddit",
-        "crown coins reviews complaints"
-      ],
-      "bonus": "2 SC",
-      "score": 24,
-      "has_referral": false,
-      "already_drafted": false,
-      "volume": "unknown",
-      "slug": "crown-coins-review-the-good-the-bad-the-broke"
-    },
-    {
       "key": "pulsz:nodeposit",
       "casino": "pulsz",
       "casino_name": "Pulsz",
@@ -911,6 +888,30 @@
       "already_drafted": false,
       "volume": "unknown",
       "slug": "wow-vegas-no-deposit-bonus-how-to-get-it"
+    },
+    {
+      "key": "general:redeem",
+      "casino": null,
+      "casino_name": null,
+      "intent": "redeem",
+      "title": "Sweepstakes casinos that actually pay out: redemption guide",
+      "why": "Broad money keyword for the whole directory; one strong hub page can pull long-tail traffic for all 67 casinos.",
+      "keywords": [
+        "do casino apps pay real money",
+        "louisiana sweepstakes casino real money",
+        "social casino real money",
+        "sweeps coins casino real money",
+        "sweepstakes casino alabama real money",
+        "sweepstakes casino florida real money",
+        "sweepstakes casino real money south africa",
+        "sweepstakes casino real money usa",
+        "sweepstakes casinos online real money"
+      ],
+      "score": 22,
+      "has_referral": false,
+      "already_drafted": false,
+      "volume": "unknown",
+      "slug": "sweepstakes-casinos-that-actually-pay-out-redemption-guide"
     },
     {
       "key": "general:howto",
@@ -1458,7 +1459,7 @@
       "bonus": "1 SC",
       "score": 19,
       "has_referral": true,
-      "already_drafted": false,
+      "already_drafted": true,
       "volume": "unknown",
       "slug": "is-myprize-legit-honest-review"
     },
@@ -4571,6 +4572,13 @@
       "volume": "unknown"
     },
     {
+      "q": "sweepstakes casinos 2026",
+      "seed": "sweepstakes casinos",
+      "casino": null,
+      "new": false,
+      "volume": "unknown"
+    },
+    {
       "q": "sweepstakes casinos reddit",
       "seed": "sweepstakes casinos",
       "casino": null,
@@ -4578,10 +4586,10 @@
       "volume": "unknown"
     },
     {
-      "q": "sweepstakes casinos 2026",
+      "q": "sweepstakes casinos california",
       "seed": "sweepstakes casinos",
       "casino": null,
-      "new": false,
+      "new": true,
       "volume": "unknown"
     },
     {
@@ -4599,17 +4607,10 @@
       "volume": "unknown"
     },
     {
-      "q": "sweepstakes casinos with instant cashout",
+      "q": "sweepstakes casinos in oklahoma",
       "seed": "sweepstakes casinos",
       "casino": null,
-      "new": false,
-      "volume": "unknown"
-    },
-    {
-      "q": "sweepstakes casinos in indiana",
-      "seed": "sweepstakes casinos",
-      "casino": null,
-      "new": false,
+      "new": true,
       "volume": "unknown"
     },
     {
@@ -4837,13 +4838,6 @@
       "volume": "unknown"
     },
     {
-      "q": "social casino 2026",
-      "seed": "social casino",
-      "casino": null,
-      "new": false,
-      "volume": "unknown"
-    },
-    {
       "q": "social casino list",
       "seed": "social casino",
       "casino": null,
@@ -4859,6 +4853,13 @@
     },
     {
       "q": "social casino real money",
+      "seed": "social casino",
+      "casino": null,
+      "new": false,
+      "volume": "unknown"
+    },
+    {
+      "q": "social casino 2026",
       "seed": "social casino",
       "casino": null,
       "new": false,
@@ -5828,6 +5829,13 @@
       "seed": "crown coins legit",
       "casino": "crowncoins",
       "new": false,
+      "volume": "unknown"
+    },
+    {
+      "q": "crown coins reviews",
+      "seed": "crown coins review",
+      "casino": "crowncoins",
+      "new": true,
       "volume": "unknown"
     },
     {
@@ -12054,14 +12062,14 @@
       "volume": "unknown"
     },
     {
-      "q": "yay casino promo code 2026 no deposit bonus",
+      "q": "yay casino promo codes for existing players",
       "seed": "yay casino promo code",
       "casino": "yaycasino",
       "new": false,
       "volume": "unknown"
     },
     {
-      "q": "yay casino promo codes for existing players",
+      "q": "yay casino promo code 2026 no deposit bonus",
       "seed": "yay casino promo code",
       "casino": "yaycasino",
       "new": false,
