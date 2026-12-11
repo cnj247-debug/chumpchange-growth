@@ -1,24 +1,15 @@
 {
-  "generated": "2026-12-10T23:50:16Z",
+  "generated": "2026-12-11T00:15:40Z",
   "site": "https://chumpchange.win",
-  "score": 35,
+  "score": 91,
   "pages_crawled": 7,
   "counts": {
     "high": 0,
-    "medium": 15,
+    "medium": 1,
     "low": 5
   },
   "links_checked": 74,
-  "broken_links": [
-    {
-      "url": "https://www.zumbacards.com",
-      "status": 0,
-      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.zumbacards.com'. (_ssl.c:1029)>",
-      "found_on": [
-        "casino list (common.js): Zumba Cards"
-      ]
-    }
-  ],
+  "broken_links": [],
   "bot_blocked_links": [
     {
       "url": "https://stake.us/?c=Chump",
@@ -29,11 +20,35 @@
       ]
     },
     {
+      "url": "https://www.luckylandcasino.com",
+      "status": 403,
+      "error": null,
+      "found_on": [
+        "casino list (common.js): LuckyLand Casino"
+      ]
+    },
+    {
+      "url": "https://www.chumbacasino.com",
+      "status": 403,
+      "error": null,
+      "found_on": [
+        "casino list (common.js): Chumba Casino"
+      ]
+    },
+    {
       "url": "https://casinio.com",
       "status": 403,
       "error": null,
       "found_on": [
         "casino list (common.js): Casinio"
+      ]
+    },
+    {
+      "url": "https://www.babacasino.com",
+      "status": 403,
+      "error": null,
+      "found_on": [
+        "casino list (common.js): Baba"
       ]
     },
     {
@@ -66,16 +81,16 @@
     {
       "url": "https://chumpchange.win/",
       "status": 200,
-      "bytes": 17125,
-      "title": "Chump Change · Turn Chump Change Into Dollar Bills",
-      "title_len": 50,
-      "desc": "Chump Change rounds up free Sweeps Coin signup bonuses at social sweepstakes casinos. Create a free account and play for fun. No purchase necessary, and prizes are never guaranteed.",
-      "desc_len": 181,
+      "bytes": 18009,
+      "title": "Free Sweeps Coins: Sweepstakes Casino No Deposit Bonuses",
+      "title_len": 56,
+      "desc": "Stack free Sweeps Coins without spending a damn dime. Chump Change rounds up every sweepstakes casino no deposit signup bonus. No purchase necessary.",
+      "desc_len": 149,
       "h1": [
-        "CHUMPCHANGE"
+        "Free Sweeps Coins: Every Sweepstakes Casino No Deposit Bonus"
       ],
       "h2": 7,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
@@ -87,22 +102,25 @@
         "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "WebSite",
+        "Organization"
+      ],
       "imgs": 3
     },
     {
       "url": "https://chumpchange.win/casinos.html",
       "status": 200,
-      "bytes": 10788,
-      "title": "All Casinos · Chump Change",
-      "title_len": 26,
-      "desc": "Every sweepstakes casino with free Sweeps Coins on signup, ranked by freeplay and rating. No purchase necessary. Prizes aren't guaranteed.",
-      "desc_len": 138,
+      "bytes": 21058,
+      "title": "All 67 Sweepstakes Casinos & Their Free Signup Bonuses",
+      "title_len": 54,
+      "desc": "All 67 sweepstakes casinos with their free Sweeps Coin signup bonuses, ranked by freeplay & rating. Grab every no deposit bonus. No purchase necessary, ever.",
+      "desc_len": 157,
       "h1": [
-        "THESTRIP"
+        "All 67 Sweepstakes Casinos & Their Free Signup Bonuses"
       ],
       "h2": 4,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/casinos.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
@@ -114,22 +132,25 @@
         "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
       "imgs": 1
     },
     {
       "url": "https://chumpchange.win/learn.html",
       "status": 200,
-      "bytes": 29048,
-      "title": "Rookie School: Sweepstakes Rules, RTP & Volatility · Chump Change",
-      "title_len": 65,
-      "desc": "New to sweepstakes casinos? Learn the rules, what RTP and volatility really mean, and the basic tips that keep you from playing like a chump.",
-      "desc_len": 141,
+      "bytes": 29978,
+      "title": "How Sweepstakes Casinos Work: RTP, Volatility & SC Rules",
+      "title_len": 56,
+      "desc": "New to sweepstakes casinos? Learn how they work, the rules, what RTP and volatility really mean, and the basic moves that keep you from playing like a chump.",
+      "desc_len": 157,
       "h1": [
-        "DON'T BE\n        A CHUMP"
+        "DON'T BE\n        A CHUMP\n         How Sweepstakes Casinos Work: Rules, RTP & Volatility"
       ],
       "h2": 8,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/learn.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
@@ -141,22 +162,25 @@
         "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
       "imgs": 1
     },
     {
       "url": "https://chumpchange.win/profile.html",
       "status": 200,
-      "bytes": 4871,
-      "title": "Profile · Chump Change",
-      "title_len": 22,
-      "desc": "Your Chump Change account, Broke Mode streak and share link.",
-      "desc_len": 60,
+      "bytes": 5900,
+      "title": "Your Chump Change Profile: Broke Mode Streak & Share Link",
+      "title_len": 57,
+      "desc": "Your Chump Change profile: track your Broke Mode streak, see the free Sweeps Coins you've claimed, and grab your share link to bring your homies along for free.",
+      "desc_len": 160,
       "h1": [
-        "CHUMPCHANGE"
+        "Your Chump Change Profile: Broke Mode Streak & Share Link"
       ],
       "h2": 1,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/profile.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
@@ -168,22 +192,25 @@
         "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "ProfilePage",
+        "BreadcrumbList"
+      ],
       "imgs": 0
     },
     {
       "url": "https://chumpchange.win/broke.html",
       "status": 200,
-      "bytes": 12427,
-      "title": "Broke Mode · Chump Change",
-      "title_len": 25,
-      "desc": "Broke Mode: the $0 game plan for stacking free Sweeps Coins. Signup bonuses, daily drops and a tracker so you never miss free coins. Entertainment only.",
-      "desc_len": 152,
+      "bytes": 13343,
+      "title": "Broke Mode: Stack Free Sweeps Coins With $0 in Your Pocket",
+      "title_len": 58,
+      "desc": "Broke Mode: the $0 game plan for stacking free Sweeps Coins. Signup bonuses, daily drops and a tracker so you never miss free coins. No purchase necessary.",
+      "desc_len": 155,
       "h1": [
-        "BROKE\n        MODE"
+        "BROKE\n        MODE\n      \n         Broke Mode: Stack Free Sweeps Coins With $0"
       ],
       "h2": 5,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/broke.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
@@ -195,22 +222,25 @@
         "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
       "imgs": 1
     },
     {
       "url": "https://chumpchange.win/privacy.html",
       "status": 200,
-      "bytes": 7025,
-      "title": "Privacy Policy · Chump Change",
-      "title_len": 29,
-      "desc": "What Chump Change collects, where signup details are stored, how email consent works, and which third parties the site uses.",
-      "desc_len": 124,
+      "bytes": 7900,
+      "title": "Privacy Policy: What Chump Change Collects & How It's Used",
+      "title_len": 58,
+      "desc": "Read the Chump Change privacy policy: what we collect when you sign up, where your details are stored, how email consent works, and which third parties we use.",
+      "desc_len": 159,
       "h1": [
         "Privacy policy."
       ],
       "h2": 10,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/privacy.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
@@ -222,22 +252,25 @@
         "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
       "imgs": 0
     },
     {
       "url": "https://chumpchange.win/index.html",
       "status": 200,
-      "bytes": 17125,
-      "title": "Chump Change · Turn Chump Change Into Dollar Bills",
-      "title_len": 50,
-      "desc": "Chump Change rounds up free Sweeps Coin signup bonuses at social sweepstakes casinos. Create a free account and play for fun. No purchase necessary, and prizes are never guaranteed.",
-      "desc_len": 181,
+      "bytes": 18009,
+      "title": "Free Sweeps Coins: Sweepstakes Casino No Deposit Bonuses",
+      "title_len": 56,
+      "desc": "Stack free Sweeps Coins without spending a damn dime. Chump Change rounds up every sweepstakes casino no deposit signup bonus. No purchase necessary.",
+      "desc_len": 149,
       "h1": [
-        "CHUMPCHANGE"
+        "Free Sweeps Coins: Every Sweepstakes Casino No Deposit Bonus"
       ],
       "h2": 7,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
@@ -249,226 +282,49 @@
         "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "WebSite",
+        "Organization"
+      ],
       "imgs": 3
     }
   ],
   "issues": [
     {
       "priority": "medium",
-      "area": "Canonical",
-      "page": "/, /casinos.html, /learn.html, /profile.html, /broke.html, /privacy.html, /index.html",
-      "problem": "No canonical tag",
-      "fix": "Add a self-referencing canonical in each page's <head>, e.g. `<link rel=\"canonical\" href=\"https://chumpchange.win/casinos.html\">`. On index.html use `https://chumpchange.win/` so / and /index.html don't count as duplicate pages.",
-      "detail": null,
-      "pages": [
-        "/",
-        "/casinos.html",
-        "/learn.html",
-        "/profile.html",
-        "/broke.html",
-        "/privacy.html",
-        "/index.html"
-      ],
-      "rank": 1
-    },
-    {
-      "priority": "medium",
-      "area": "Headings",
-      "page": "/, /profile.html, /index.html",
-      "problem": "The <h1> is just “CHUMPCHANGE” — no keyword in it",
-      "fix": "Put real words in the H1 (e.g. “Free Sweeps Coins: 67 Sweepstakes Casinos That Pay You to Sign Up”). Keep the neon logo as a styled span if you like the look.",
-      "detail": null,
-      "pages": [
-        "/",
-        "/profile.html",
-        "/index.html"
-      ],
-      "rank": 2
-    },
-    {
-      "priority": "medium",
-      "area": "Titles",
-      "page": "/casinos.html",
-      "problem": "Title is only 26 chars: “All Casinos · Chump Change”",
-      "fix": "Stretch it to 30-60 characters with a keyword people actually search, e.g. “free sweeps coins”, “no deposit sweepstakes casino”.",
-      "detail": null,
-      "pages": [
-        "/casinos.html"
-      ],
-      "rank": 3
-    },
-    {
-      "priority": "medium",
-      "area": "Headings",
-      "page": "/casinos.html",
-      "problem": "The <h1> is just “THESTRIP” — no keyword in it",
-      "fix": "Put real words in the H1 (e.g. “Free Sweeps Coins: 67 Sweepstakes Casinos That Pay You to Sign Up”). Keep the neon logo as a styled span if you like the look.",
-      "detail": null,
-      "pages": [
-        "/casinos.html"
-      ],
-      "rank": 4
-    },
-    {
-      "priority": "medium",
-      "area": "Titles",
-      "page": "/learn.html",
-      "problem": "Title is 65 chars (Google cuts off ~60): “Rookie School: Sweepstakes Rules, RTP & Volatility · Chump Change”",
-      "fix": "Trim to 30-60 characters and put the keyword first.",
-      "detail": null,
-      "pages": [
-        "/learn.html"
-      ],
-      "rank": 5
-    },
-    {
-      "priority": "medium",
-      "area": "Titles",
-      "page": "/profile.html",
-      "problem": "Title is only 22 chars: “Profile · Chump Change”",
-      "fix": "Stretch it to 30-60 characters with a keyword people actually search, e.g. “free sweeps coins”, “no deposit sweepstakes casino”.",
-      "detail": null,
-      "pages": [
-        "/profile.html"
-      ],
-      "rank": 6
-    },
-    {
-      "priority": "medium",
-      "area": "Titles",
-      "page": "/broke.html",
-      "problem": "Title is only 25 chars: “Broke Mode · Chump Change”",
-      "fix": "Stretch it to 30-60 characters with a keyword people actually search, e.g. “free sweeps coins”, “no deposit sweepstakes casino”.",
-      "detail": null,
-      "pages": [
-        "/broke.html"
-      ],
-      "rank": 7
-    },
-    {
-      "priority": "medium",
-      "area": "Titles",
-      "page": "/privacy.html",
-      "problem": "Title is only 29 chars: “Privacy Policy · Chump Change”",
-      "fix": "Stretch it to 30-60 characters with a keyword people actually search, e.g. “free sweeps coins”, “no deposit sweepstakes casino”.",
-      "detail": null,
-      "pages": [
-        "/privacy.html"
-      ],
-      "rank": 8
-    },
-    {
-      "priority": "medium",
       "area": "Titles",
       "page": "/, /index.html",
-      "problem": "Duplicate title “Chump Change · Turn Chump Change Into Dollar Bills”",
+      "problem": "Duplicate title “Free Sweeps Coins: Sweepstakes Casino No Deposit Bonuses”",
       "fix": "Give each page its own title.",
       "detail": null,
       "pages": [
         "/, /index.html"
       ],
-      "rank": 9
-    },
-    {
-      "priority": "medium",
-      "area": "Broken links",
-      "page": "casino list (common.js): Zumba Cards",
-      "problem": "Outbound link is dead (SSL certificate error): https://www.zumbacards.com",
-      "fix": "The site's security certificate doesn't match this address, so visitors get a scary 'not secure' warning. Try the address without www (or the casino's current URL) and update it in common.js.",
-      "detail": null,
-      "pages": [
-        "casino list (common.js): Zumba Cards"
-      ],
-      "rank": 10
-    },
-    {
-      "priority": "medium",
-      "area": "Structured data",
-      "page": "/profile.html, /broke.html, /privacy.html, /index.html",
-      "problem": "No structured data (JSON-LD)",
-      "fix": "Add a JSON-LD WebPage/Article block so Google can show rich results.",
-      "detail": null,
-      "pages": [
-        "/profile.html",
-        "/broke.html",
-        "/privacy.html",
-        "/index.html"
-      ],
-      "rank": 11
-    },
-    {
-      "priority": "medium",
-      "area": "Structured data",
-      "page": "/",
-      "problem": "No structured data (JSON-LD)",
-      "fix": "Add a JSON-LD WebSite + Organization (and an ItemList of the casinos) block so Google can show rich results.",
-      "detail": null,
-      "pages": [
-        "/"
-      ],
-      "rank": 12
-    },
-    {
-      "priority": "medium",
-      "area": "Structured data",
-      "page": "/casinos.html",
-      "problem": "No structured data (JSON-LD)",
-      "fix": "Add a JSON-LD ItemList of casinos block so Google can show rich results.",
-      "detail": null,
-      "pages": [
-        "/casinos.html"
-      ],
-      "rank": 13
-    },
-    {
-      "priority": "medium",
-      "area": "Structured data",
-      "page": "/learn.html",
-      "problem": "No structured data (JSON-LD)",
-      "fix": "Add a JSON-LD FAQPage or Article block so Google can show rich results.",
-      "detail": null,
-      "pages": [
-        "/learn.html"
-      ],
-      "rank": 14
-    },
-    {
-      "priority": "medium",
-      "area": "Meta description",
-      "page": "/profile.html",
-      "problem": "Meta description only 60 chars: “Your Chump Change account, Broke Mode streak and share link.”",
-      "fix": "Expand to 70-160 characters with the keyword and a reason to click.",
-      "detail": null,
-      "pages": [
-        "/profile.html"
-      ],
-      "rank": 15
+      "rank": 1
     },
     {
       "priority": "low",
-      "area": "Meta description",
-      "page": "/, /index.html",
-      "problem": "Meta description is 181 chars (cut off after ~160)",
-      "fix": "Trim to 70-160 characters.",
+      "area": "Canonical",
+      "page": "/index.html",
+      "problem": "Canonical points somewhere else: https://chumpchange.win/",
+      "fix": "Make sure that's on purpose; it tells Google not to index this URL.",
       "detail": null,
       "pages": [
-        "/",
         "/index.html"
       ],
-      "rank": 16
+      "rank": 2
     },
     {
       "priority": "low",
       "area": "Speed",
       "page": "/assets/mascot-broke.jpg",
-      "problem": "assets/mascot-broke.jpg is 239 KB",
+      "problem": "assets/mascot-broke.jpg is 77 KB",
       "fix": "Compress images to WebP (squoosh.app, free) and minify CSS/JS; faster pages rank better on phones.",
       "detail": null,
       "pages": [
         "/assets/mascot-broke.jpg"
       ],
-      "rank": 17
+      "rank": 3
     },
     {
       "priority": "low",
@@ -480,7 +336,7 @@
       "pages": [
         "/assets/art-banner.jpg"
       ],
-      "rank": 18
+      "rank": 4
     },
     {
       "priority": "low",
@@ -492,7 +348,7 @@
       "pages": [
         "/style.css"
       ],
-      "rank": 19
+      "rank": 5
     },
     {
       "priority": "low",
@@ -504,7 +360,7 @@
       "pages": [
         "/common.js"
       ],
-      "rank": 20
+      "rank": 6
     }
   ],
   "note": "The site builds most casino cards with JavaScript, so this audit reads the raw HTML (what Google sees first) plus the casino links in common.js."
