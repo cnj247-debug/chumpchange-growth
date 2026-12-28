@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-28T12:39:03Z",
+  "generated": "2026-12-28T22:03:46Z",
   "site": "https://chumpchange.win",
   "score": 0,
   "pages_crawled": 40,
   "counts": {
-    "high": 103,
-    "medium": 15,
-    "low": 5
+    "high": 102,
+    "medium": 9,
+    "low": 2
   },
-  "links_checked": 141,
+  "links_checked": 144,
   "broken_links": [
     {
       "url": "https://chumpchange.win/bonus/casinos.html",
@@ -37,6 +37,7 @@
       "found_on": [
         "/bonus/",
         "/bonus/chumba.html",
+        "/bonus/coinsbackcasino.html",
         "/bonus/hellomillions.html"
       ]
     },
@@ -155,6 +156,7 @@
       "found_on": [
         "/bonus/",
         "/bonus/acebet.html",
+        "/bonus/coinsbackcasino.html",
         "/bonus/hellomillions.html"
       ]
     },
@@ -321,7 +323,8 @@
       "found_on": [
         "/bonus/",
         "/bonus/acebet.html",
-        "/bonus/chumba.html"
+        "/bonus/chumba.html",
+        "/bonus/coinsbackcasino.html"
       ]
     },
     {
@@ -379,7 +382,8 @@
       "found_on": [
         "/bonus/",
         "/bonus/acebet.html",
-        "/bonus/chumba.html"
+        "/bonus/chumba.html",
+        "/bonus/coinsbackcasino.html"
       ]
     },
     {
@@ -601,7 +605,8 @@
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/"
+        "/bonus/",
+        "/bonus/coinsbackcasino.html"
       ]
     },
     {
@@ -834,7 +839,8 @@
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/"
+        "/bonus/",
+        "/bonus/coinsbackcasino.html"
       ]
     },
     {
@@ -1062,61 +1068,67 @@
     {
       "url": "https://chumpchange.win/",
       "status": 200,
-      "bytes": 3841,
+      "bytes": 5669,
       "title": "Free Sweeps Coins & Daily Bonuses | Chump Change",
       "title_len": 48,
-      "desc": "Every sweepstakes casino no-deposit bonus and daily free play in one place, checked nightly. Create a free profile, track your streak, and grab today's drops. 18+.",
-      "desc_len": 163,
+      "desc": "Every sweepstakes casino no-deposit bonus and daily free play in one place, checked nightly. Create a free profile, track your streak, and grab today's drops.",
+      "desc_len": 158,
       "h1": [
         "Free Sweeps Coinsevery single day."
       ],
       "h2": 3,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
         "title": "Free Sweeps Coins & Daily Bonuses | Chump Change",
-        "description": "Every sweepstakes casino no-deposit bonus and daily free play in one place, checked nightly. Create a free profile, track your streak, and grab today's drops. 18+.",
+        "description": "Every sweepstakes casino no-deposit bonus and daily free play in one place, checked nightly. Create a free profile, track your streak, and grab today's drops.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": null,
-        "type": null
+        "url": "https://chumpchange.win/",
+        "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "WebSite",
+        "Organization"
+      ],
       "imgs": 2
     },
     {
       "url": "https://chumpchange.win/casinos.html",
       "status": 200,
-      "bytes": 3624,
-      "title": "Every Sweepstakes Casino: Signup & Daily Bonuses | Chump Change",
-      "title_len": 63,
+      "bytes": 17114,
+      "title": "Sweepstakes Casinos: Signup & Daily Bonuses | Chump Change",
+      "title_len": 58,
       "desc": "The full list of sweepstakes casinos with their free start-up bonus and daily login bonus, side by side. Filter by no-deposit, daily, and new. 18+.",
       "desc_len": 147,
       "h1": [
-        "Every Sweeps Casino"
+        "Every Sweepstakes Casino"
       ],
       "h2": 0,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/casinos.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Every Sweepstakes Casino: Signup & Daily Bonuses | Chump Change",
+        "title": "Sweepstakes Casinos: Signup & Daily Bonuses | Chump Change",
         "description": "The full list of sweepstakes casinos with their free start-up bonus and daily login bonus, side by side. Filter by no-deposit, daily, and new. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": null,
-        "type": null
+        "url": "https://chumpchange.win/casinos.html",
+        "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "BreadcrumbList",
+        "CollectionPage"
+      ],
       "imgs": 1
     },
     {
       "url": "https://chumpchange.win/drops.html",
       "status": 200,
-      "bytes": 3557,
+      "bytes": 5060,
       "title": "Today's Free Spins & Daily Bonus Drops | Chump Change",
       "title_len": 53,
       "desc": "A live feed of sweepstakes casino free spins, daily login bonuses, and no-deposit drops, plus a daily checklist to claim them all. 18+.",
@@ -1125,7 +1137,7 @@
         "Today'sDrops"
       ],
       "h2": 3,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/drops.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
@@ -1133,17 +1145,19 @@
         "title": "Today's Free Spins & Daily Bonus Drops | Chump Change",
         "description": "A live feed of sweepstakes casino free spins, daily login bonuses, and no-deposit drops, plus a daily checklist to claim them all. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": null,
-        "type": null
+        "url": "https://chumpchange.win/drops.html",
+        "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
       "imgs": 0
     },
     {
       "url": "https://chumpchange.win/school.html",
       "status": 200,
-      "bytes": 8452,
+      "bytes": 9958,
       "title": "Rookie School: How Sweepstakes Casinos Work | Chump Change",
       "title_len": 58,
       "desc": "Learn Gold Coins vs Sweeps Coins, no-deposit and daily bonuses, playthrough, redemptions, mail-in entries, and state rules in 8 quick lessons. 18+.",
@@ -1152,7 +1166,7 @@
         "Don't bea chump."
       ],
       "h2": 2,
-      "canonical": null,
+      "canonical": "https://chumpchange.win/school.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
@@ -1160,17 +1174,19 @@
         "title": "Rookie School: How Sweepstakes Casinos Work | Chump Change",
         "description": "Learn Gold Coins vs Sweeps Coins, no-deposit and daily bonuses, playthrough, redemptions, mail-in entries, and state rules in 8 quick lessons. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": null,
-        "type": null
+        "url": "https://chumpchange.win/school.html",
+        "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
       "imgs": 1
     },
     {
       "url": "https://chumpchange.win/partner.html",
       "status": 200,
-      "bytes": 5833,
+      "bytes": 7283,
       "title": "Sponsors & Partners | Legal | Chump Change",
       "title_len": 42,
       "desc": "How Chump Change works, our affiliate disclosure, and how casinos, streamers, and partners can work with us.",
@@ -1184,24 +1200,26 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Legal, Sponsors & Partners | Chump Change",
+        "title": "Sponsors & Partners | Legal | Chump Change",
         "description": "How Chump Change works, our affiliate disclosure, and how casinos, streamers, and partners can work with us.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": null,
-        "type": null
+        "url": "https://chumpchange.win/partner.html",
+        "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
       "imgs": 1
     },
     {
       "url": "https://chumpchange.win/privacy.html",
       "status": 200,
-      "bytes": 3511,
-      "title": "Privacy Policy | Chump Change",
-      "title_len": 29,
-      "desc": "What Chump Change collects, where it is stored, and how to remove it.",
-      "desc_len": 69,
+      "bytes": 5045,
+      "title": "Privacy Policy: What We Collect | Chump Change",
+      "title_len": 46,
+      "desc": "What Chump Change collects, where it is stored, and how to have your email removed from our list.",
+      "desc_len": 97,
       "h1": [
         "Privacy policy"
       ],
@@ -1211,14 +1229,16 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Privacy Policy | Chump Change",
-        "description": "What Chump Change collects, where it is stored, and how to remove it.",
+        "title": "Privacy Policy: What We Collect | Chump Change",
+        "description": "What Chump Change collects, where it is stored, and how to have your email removed from our list.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": null,
-        "type": null
+        "url": "https://chumpchange.win/privacy.html",
+        "type": "website"
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
       "imgs": 0
     },
     {
@@ -1714,8 +1734,32 @@
     },
     {
       "url": "https://chumpchange.win/bonus/coinsbackcasino.html",
-      "status": 503,
-      "bytes": 54887
+      "status": 200,
+      "bytes": 4087,
+      "title": "CoinsBack Casino Bonus: Signup & Daily Offer | Chump Change",
+      "title_len": 59,
+      "desc": "CoinsBack Casino signup bonus: 2 SC, daily bonus: Up to 0.25 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+      "desc_len": 128,
+      "h1": [
+        "CoinsBack Casino bonus"
+      ],
+      "h2": 3,
+      "canonical": "https://chumpchange.win/bonus/coinsbackcasino.html",
+      "lang": "en",
+      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "robots": null,
+      "og": {
+        "title": "CoinsBack Casino Bonus: Signup & Daily Offer | Chump Change",
+        "description": "CoinsBack Casino signup bonus: 2 SC, daily bonus: Up to 0.25 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "image": "https://chumpchange.win/assets/art-banner.jpg",
+        "url": "https://chumpchange.win/bonus/coinsbackcasino.html",
+        "type": null
+      },
+      "twitter_card": "summary_large_image",
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
+      "imgs": 0
     },
     {
       "url": "https://chumpchange.win/bonus/coinsroyale.html",
@@ -2185,18 +2229,6 @@
   "issues": [
     {
       "priority": "high",
-      "area": "Crawling",
-      "page": "/bonus/coinsbackcasino.html",
-      "problem": "Sitemap URL returns 503",
-      "fix": "Fix the page or remove it from sitemap.xml.",
-      "detail": null,
-      "pages": [
-        "/bonus/coinsbackcasino.html"
-      ],
-      "rank": 1
-    },
-    {
-      "priority": "high",
       "area": "Broken links",
       "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html",
       "problem": "Internal link is dead (404): https://chumpchange.win/bonus/casinos.html",
@@ -2205,7 +2237,7 @@
       "pages": [
         "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html"
       ],
-      "rank": 2
+      "rank": 1
     },
     {
       "priority": "high",
@@ -2217,19 +2249,19 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 3
+      "rank": 2
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/, /bonus/chumba.html, /bonus/hellomillions.html",
+      "page": "/bonus/, /bonus/chumba.html, /bonus/coinsbackcasino.html, /bonus/hellomillions.html",
       "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/acebet.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/, /bonus/chumba.html, /bonus/hellomillions.html"
+        "/bonus/, /bonus/chumba.html, /bonus/coinsbackcasino.html, /bonus/hellomillions.html"
       ],
-      "rank": 4
+      "rank": 3
     },
     {
       "priority": "high",
@@ -2241,7 +2273,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 5
+      "rank": 4
     },
     {
       "priority": "high",
@@ -2253,7 +2285,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 6
+      "rank": 5
     },
     {
       "priority": "high",
@@ -2265,7 +2297,7 @@
       "pages": [
         "/bonus/, /bonus/bangcoins.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "priority": "high",
@@ -2277,7 +2309,7 @@
       "pages": [
         "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "priority": "high",
@@ -2289,7 +2321,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "priority": "high",
@@ -2301,7 +2333,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 10
+      "rank": 9
     },
     {
       "priority": "high",
@@ -2313,7 +2345,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "priority": "high",
@@ -2325,7 +2357,7 @@
       "pages": [
         "/bonus/, /bonus/baba.html, /bonus/casinio.html, /bonus/chipnwin.html, /bonus/cidercasino.html"
       ],
-      "rank": 12
+      "rank": 11
     },
     {
       "priority": "high",
@@ -2337,7 +2369,7 @@
       "pages": [
         "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/chipnwin.html, /bonus/cidercasino.html"
       ],
-      "rank": 13
+      "rank": 12
     },
     {
       "priority": "high",
@@ -2349,7 +2381,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 14
+      "rank": 13
     },
     {
       "priority": "high",
@@ -2361,19 +2393,19 @@
       "pages": [
         "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/cidercasino.html"
       ],
-      "rank": 15
+      "rank": 14
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/, /bonus/acebet.html, /bonus/hellomillions.html",
+      "page": "/bonus/, /bonus/acebet.html, /bonus/coinsbackcasino.html, /bonus/hellomillions.html",
       "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/chumba.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/, /bonus/acebet.html, /bonus/hellomillions.html"
+        "/bonus/, /bonus/acebet.html, /bonus/coinsbackcasino.html, /bonus/hellomillions.html"
       ],
-      "rank": 16
+      "rank": 15
     },
     {
       "priority": "high",
@@ -2385,7 +2417,7 @@
       "pages": [
         "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
       ],
-      "rank": 17
+      "rank": 16
     },
     {
       "priority": "high",
@@ -2397,7 +2429,7 @@
       "pages": [
         "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
       ],
-      "rank": 18
+      "rank": 17
     },
     {
       "priority": "high",
@@ -2409,7 +2441,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 19
+      "rank": 18
     },
     {
       "priority": "high",
@@ -2421,7 +2453,7 @@
       "pages": [
         "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/hellomillions.html"
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "priority": "high",
@@ -2433,7 +2465,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 21
+      "rank": 20
     },
     {
       "priority": "high",
@@ -2445,7 +2477,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 22
+      "rank": 21
     },
     {
       "priority": "high",
@@ -2457,7 +2489,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 23
+      "rank": 22
     },
     {
       "priority": "high",
@@ -2469,7 +2501,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 24
+      "rank": 23
     },
     {
       "priority": "high",
@@ -2481,7 +2513,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 25
+      "rank": 24
     },
     {
       "priority": "high",
@@ -2493,7 +2525,7 @@
       "pages": [
         "/bonus/, /bonus/bangcoins.html"
       ],
-      "rank": 26
+      "rank": 25
     },
     {
       "priority": "high",
@@ -2505,7 +2537,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 27
+      "rank": 26
     },
     {
       "priority": "high",
@@ -2517,7 +2549,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 28
+      "rank": 27
     },
     {
       "priority": "high",
@@ -2529,7 +2561,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 29
+      "rank": 28
     },
     {
       "priority": "high",
@@ -2541,7 +2573,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 30
+      "rank": 29
     },
     {
       "priority": "high",
@@ -2553,7 +2585,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 31
+      "rank": 30
     },
     {
       "priority": "high",
@@ -2565,7 +2597,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 32
+      "rank": 31
     },
     {
       "priority": "high",
@@ -2577,7 +2609,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 33
+      "rank": 32
     },
     {
       "priority": "high",
@@ -2589,19 +2621,19 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 34
+      "rank": 33
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html",
+      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/coinsbackcasino.html",
       "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/hellomillions.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/, /bonus/acebet.html, /bonus/chumba.html"
+        "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/coinsbackcasino.html"
       ],
-      "rank": 35
+      "rank": 34
     },
     {
       "priority": "high",
@@ -2613,7 +2645,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 36
+      "rank": 35
     },
     {
       "priority": "high",
@@ -2625,7 +2657,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 37
+      "rank": 36
     },
     {
       "priority": "high",
@@ -2637,7 +2669,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 38
+      "rank": 37
     },
     {
       "priority": "high",
@@ -2649,7 +2681,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 39
+      "rank": 38
     },
     {
       "priority": "high",
@@ -2661,7 +2693,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 40
+      "rank": 39
     },
     {
       "priority": "high",
@@ -2673,19 +2705,19 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 41
+      "rank": 40
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html",
+      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/coinsbackcasino.html",
       "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/legendz.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/, /bonus/acebet.html, /bonus/chumba.html"
+        "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/coinsbackcasino.html"
       ],
-      "rank": 42
+      "rank": 41
     },
     {
       "priority": "high",
@@ -2697,7 +2729,7 @@
       "pages": [
         "/bonus/, /bonus/acebet.html, /bonus/chumba.html"
       ],
-      "rank": 43
+      "rank": 42
     },
     {
       "priority": "high",
@@ -2709,7 +2741,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 44
+      "rank": 43
     },
     {
       "priority": "high",
@@ -2721,7 +2753,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 45
+      "rank": 44
     },
     {
       "priority": "high",
@@ -2733,7 +2765,7 @@
       "pages": [
         "/bonus/, /bonus/acebet.html, /bonus/chumba.html"
       ],
-      "rank": 46
+      "rank": 45
     },
     {
       "priority": "high",
@@ -2745,7 +2777,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 47
+      "rank": 46
     },
     {
       "priority": "high",
@@ -2757,7 +2789,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 48
+      "rank": 47
     },
     {
       "priority": "high",
@@ -2769,7 +2801,7 @@
       "pages": [
         "/bonus/, /bonus/hellomillions.html"
       ],
-      "rank": 49
+      "rank": 48
     },
     {
       "priority": "high",
@@ -2781,7 +2813,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 50
+      "rank": 49
     },
     {
       "priority": "high",
@@ -2793,7 +2825,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 51
+      "rank": 50
     },
     {
       "priority": "high",
@@ -2805,7 +2837,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 52
+      "rank": 51
     },
     {
       "priority": "high",
@@ -2817,7 +2849,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 53
+      "rank": 52
     },
     {
       "priority": "high",
@@ -2829,7 +2861,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 54
+      "rank": 53
     },
     {
       "priority": "high",
@@ -2841,7 +2873,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 55
+      "rank": 54
     },
     {
       "priority": "high",
@@ -2853,7 +2885,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 56
+      "rank": 55
     },
     {
       "priority": "high",
@@ -2865,7 +2897,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 57
+      "rank": 56
     },
     {
       "priority": "high",
@@ -2877,7 +2909,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 58
+      "rank": 57
     },
     {
       "priority": "high",
@@ -2889,7 +2921,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 59
+      "rank": 58
     },
     {
       "priority": "high",
@@ -2901,7 +2933,7 @@
       "pages": [
         "/bonus/, /bonus/hellomillions.html"
       ],
-      "rank": 60
+      "rank": 59
     },
     {
       "priority": "high",
@@ -2913,7 +2945,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 61
+      "rank": 60
     },
     {
       "priority": "high",
@@ -2925,7 +2957,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 62
+      "rank": 61
     },
     {
       "priority": "high",
@@ -2937,7 +2969,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 63
+      "rank": 62
     },
     {
       "priority": "high",
@@ -2949,7 +2981,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 64
+      "rank": 63
     },
     {
       "priority": "high",
@@ -2961,7 +2993,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 65
+      "rank": 64
     },
     {
       "priority": "high",
@@ -2973,7 +3005,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 66
+      "rank": 65
     },
     {
       "priority": "high",
@@ -2985,7 +3017,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 67
+      "rank": 66
     },
     {
       "priority": "high",
@@ -2997,19 +3029,19 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 68
+      "rank": 67
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/",
+      "page": "/bonus/, /bonus/coinsbackcasino.html",
       "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rolla.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/"
+        "/bonus/, /bonus/coinsbackcasino.html"
       ],
-      "rank": 69
+      "rank": 68
     },
     {
       "priority": "high",
@@ -3021,7 +3053,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 70
+      "rank": 69
     },
     {
       "priority": "high",
@@ -3033,7 +3065,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 71
+      "rank": 70
     },
     {
       "priority": "high",
@@ -3045,7 +3077,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 72
+      "rank": 71
     },
     {
       "priority": "high",
@@ -3057,7 +3089,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 73
+      "rank": 72
     },
     {
       "priority": "high",
@@ -3069,7 +3101,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 74
+      "rank": 73
     },
     {
       "priority": "high",
@@ -3081,7 +3113,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 75
+      "rank": 74
     },
     {
       "priority": "high",
@@ -3093,7 +3125,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 76
+      "rank": 75
     },
     {
       "priority": "high",
@@ -3105,7 +3137,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 77
+      "rank": 76
     },
     {
       "priority": "high",
@@ -3117,7 +3149,7 @@
       "pages": [
         "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
       ],
-      "rank": 78
+      "rank": 77
     },
     {
       "priority": "high",
@@ -3129,7 +3161,7 @@
       "pages": [
         "/bonus/, /bonus/hellomillions.html"
       ],
-      "rank": 79
+      "rank": 78
     },
     {
       "priority": "high",
@@ -3141,7 +3173,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 80
+      "rank": 79
     },
     {
       "priority": "high",
@@ -3153,7 +3185,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 81
+      "rank": 80
     },
     {
       "priority": "high",
@@ -3165,7 +3197,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 82
+      "rank": 81
     },
     {
       "priority": "high",
@@ -3177,7 +3209,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 83
+      "rank": 82
     },
     {
       "priority": "high",
@@ -3189,7 +3221,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 84
+      "rank": 83
     },
     {
       "priority": "high",
@@ -3201,7 +3233,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 85
+      "rank": 84
     },
     {
       "priority": "high",
@@ -3213,7 +3245,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 86
+      "rank": 85
     },
     {
       "priority": "high",
@@ -3225,7 +3257,7 @@
       "pages": [
         "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
       ],
-      "rank": 87
+      "rank": 86
     },
     {
       "priority": "high",
@@ -3237,7 +3269,7 @@
       "pages": [
         "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
       ],
-      "rank": 88
+      "rank": 87
     },
     {
       "priority": "high",
@@ -3249,7 +3281,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 89
+      "rank": 88
     },
     {
       "priority": "high",
@@ -3261,7 +3293,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 90
+      "rank": 89
     },
     {
       "priority": "high",
@@ -3273,7 +3305,7 @@
       "pages": [
         "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
       ],
-      "rank": 91
+      "rank": 90
     },
     {
       "priority": "high",
@@ -3285,7 +3317,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 92
+      "rank": 91
     },
     {
       "priority": "high",
@@ -3297,7 +3329,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 93
+      "rank": 92
     },
     {
       "priority": "high",
@@ -3309,7 +3341,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 94
+      "rank": 93
     },
     {
       "priority": "high",
@@ -3321,7 +3353,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 95
+      "rank": 94
     },
     {
       "priority": "high",
@@ -3333,19 +3365,19 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 96
+      "rank": 95
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/",
+      "page": "/bonus/, /bonus/coinsbackcasino.html",
       "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/wowvegas.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/"
+        "/bonus/, /bonus/coinsbackcasino.html"
       ],
-      "rank": 97
+      "rank": 96
     },
     {
       "priority": "high",
@@ -3357,7 +3389,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 98
+      "rank": 97
     },
     {
       "priority": "high",
@@ -3369,7 +3401,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 99
+      "rank": 98
     },
     {
       "priority": "high",
@@ -3381,7 +3413,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 100
+      "rank": 99
     },
     {
       "priority": "high",
@@ -3393,7 +3425,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 101
+      "rank": 100
     },
     {
       "priority": "high",
@@ -3405,7 +3437,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 102
+      "rank": 101
     },
     {
       "priority": "high",
@@ -3417,46 +3449,7 @@
       "pages": [
         "/bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html, /bonus/baba.html"
       ],
-      "rank": 103
-    },
-    {
-      "priority": "medium",
-      "area": "Canonical",
-      "page": "/, /casinos.html, /drops.html, /school.html",
-      "problem": "No canonical tag",
-      "fix": "Add a self-referencing canonical in each page's <head>, e.g. `<link rel=\"canonical\" href=\"https://chumpchange.win/casinos.html\">`. On index.html use `https://chumpchange.win/` so / and /index.html don't count as duplicate pages.",
-      "detail": null,
-      "pages": [
-        "/",
-        "/casinos.html",
-        "/drops.html",
-        "/school.html"
-      ],
-      "rank": 104
-    },
-    {
-      "priority": "medium",
-      "area": "Titles",
-      "page": "/casinos.html",
-      "problem": "Title is 63 chars (Google cuts off ~60): “Every Sweepstakes Casino: Signup & Daily Bonuses | Chump Change”",
-      "fix": "Trim to 30-60 characters and put the keyword first.",
-      "detail": null,
-      "pages": [
-        "/casinos.html"
-      ],
-      "rank": 105
-    },
-    {
-      "priority": "medium",
-      "area": "Titles",
-      "page": "/privacy.html",
-      "problem": "Title is only 29 chars: “Privacy Policy | Chump Change”",
-      "fix": "Stretch it to 30-60 characters with a keyword people actually search, e.g. “free sweeps coins”, “no deposit sweepstakes casino”.",
-      "detail": null,
-      "pages": [
-        "/privacy.html"
-      ],
-      "rank": 106
+      "rank": 102
     },
     {
       "priority": "medium",
@@ -3468,7 +3461,7 @@
       "pages": [
         "/bonus/ace.html"
       ],
-      "rank": 107
+      "rank": 103
     },
     {
       "priority": "medium",
@@ -3480,7 +3473,7 @@
       "pages": [
         "/bonus/baba.html"
       ],
-      "rank": 108
+      "rank": 104
     },
     {
       "priority": "medium",
@@ -3492,7 +3485,7 @@
       "pages": [
         "/bonus/betr.html"
       ],
-      "rank": 109
+      "rank": 105
     },
     {
       "priority": "medium",
@@ -3504,7 +3497,7 @@
       "pages": [
         "/bonus/clubs.html"
       ],
-      "rank": 110
+      "rank": 106
     },
     {
       "priority": "medium",
@@ -3516,7 +3509,7 @@
       "pages": [
         "/bonus/coinz.html"
       ],
-      "rank": 111
+      "rank": 107
     },
     {
       "priority": "medium",
@@ -3528,7 +3521,7 @@
       "pages": [
         "/bonus/dara.html"
       ],
-      "rank": 112
+      "rank": 108
     },
     {
       "priority": "medium",
@@ -3540,7 +3533,7 @@
       "pages": [
         "/bonus/fliff.html"
       ],
-      "rank": 113
+      "rank": 109
     },
     {
       "priority": "medium",
@@ -3552,59 +3545,19 @@
       "pages": [
         "/bonus/fortunewins.html"
       ],
-      "rank": 114
+      "rank": 110
     },
     {
       "priority": "medium",
       "area": "Structured data",
-      "page": "/drops.html, /school.html, /partner.html, /privacy.html, /bonus/",
+      "page": "/bonus/",
       "problem": "No structured data (JSON-LD)",
       "fix": "Add a JSON-LD WebPage/Article block so Google can show rich results.",
       "detail": null,
       "pages": [
-        "/drops.html",
-        "/school.html",
-        "/partner.html",
-        "/privacy.html",
         "/bonus/"
       ],
-      "rank": 115
-    },
-    {
-      "priority": "medium",
-      "area": "Structured data",
-      "page": "/",
-      "problem": "No structured data (JSON-LD)",
-      "fix": "Add a JSON-LD WebSite + Organization (and an ItemList of the casinos) block so Google can show rich results.",
-      "detail": null,
-      "pages": [
-        "/"
-      ],
-      "rank": 116
-    },
-    {
-      "priority": "medium",
-      "area": "Structured data",
-      "page": "/casinos.html",
-      "problem": "No structured data (JSON-LD)",
-      "fix": "Add a JSON-LD ItemList of casinos block so Google can show rich results.",
-      "detail": null,
-      "pages": [
-        "/casinos.html"
-      ],
-      "rank": 117
-    },
-    {
-      "priority": "medium",
-      "area": "Meta description",
-      "page": "/privacy.html",
-      "problem": "Meta description only 69 chars: “What Chump Change collects, where it is stored, and how to remove it.”",
-      "fix": "Expand to 70-160 characters with the keyword and a reason to click.",
-      "detail": null,
-      "pages": [
-        "/privacy.html"
-      ],
-      "rank": 118
+      "rank": 111
     },
     {
       "priority": "low",
@@ -3617,24 +3570,12 @@
         "/casinos.html",
         "/bonus/"
       ],
-      "rank": 119
-    },
-    {
-      "priority": "low",
-      "area": "Meta description",
-      "page": "/",
-      "problem": "Meta description is 163 chars (cut off after ~160)",
-      "fix": "Trim to 70-160 characters.",
-      "detail": null,
-      "pages": [
-        "/"
-      ],
-      "rank": 120
+      "rank": 112
     },
     {
       "priority": "low",
       "area": "Social tags",
-      "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html, /bonus/baba.html, /bonus/bangcoins.html, /bonus/betr.html, /bonus/bigpirate.html, /bonus/blitzmania.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chanced.html, /bonus/chipnwin.html, /bonus/chumba.html, /bonus/cidercasino.html, /bonus/clubs.html, /bonus/coinsroyale.html, /bonus/coinz.html, /bonus/courtside.html, /bonus/crazycoins.html, /bonus/crowncoins.html, /bonus/dara.html, /bonus/dimesweeps.html, /bonus/farmspins.html, /bonus/fliff.html, /bonus/fortunarush.html, /bonus/fortunepurple.html, /bonus/fortunewins.html, /bonus/globalpoker.html, /bonus/goldenhearts.html, /bonus/goldmachine.html, /bonus/hellomillions.html",
+      "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html, /bonus/baba.html, /bonus/bangcoins.html, /bonus/betr.html, /bonus/bigpirate.html, /bonus/blitzmania.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chanced.html, /bonus/chipnwin.html, /bonus/chumba.html, /bonus/cidercasino.html, /bonus/clubs.html, /bonus/coinsbackcasino.html, /bonus/coinsroyale.html, /bonus/coinz.html, /bonus/courtside.html, /bonus/crazycoins.html, /bonus/crowncoins.html, /bonus/dara.html, /bonus/dimesweeps.html, /bonus/farmspins.html, /bonus/fliff.html, /bonus/fortunarush.html, /bonus/fortunepurple.html, /bonus/fortunewins.html, /bonus/globalpoker.html, /bonus/goldenhearts.html, /bonus/goldmachine.html, /bonus/hellomillions.html",
       "problem": "Missing Open Graph tags: og:type",
       "fix": "Add the missing og: tags so Facebook/X previews look right.",
       "detail": null,
@@ -3656,6 +3597,7 @@
         "/bonus/chumba.html",
         "/bonus/cidercasino.html",
         "/bonus/clubs.html",
+        "/bonus/coinsbackcasino.html",
         "/bonus/coinsroyale.html",
         "/bonus/coinz.html",
         "/bonus/courtside.html",
@@ -3673,35 +3615,7 @@
         "/bonus/goldmachine.html",
         "/bonus/hellomillions.html"
       ],
-      "rank": 121
-    },
-    {
-      "priority": "low",
-      "area": "Social tags",
-      "page": "/casinos.html, /drops.html, /school.html, /partner.html, /privacy.html",
-      "problem": "Missing Open Graph tags: og:url, og:type",
-      "fix": "Add the missing og: tags so Facebook/X previews look right.",
-      "detail": null,
-      "pages": [
-        "/casinos.html",
-        "/drops.html",
-        "/school.html",
-        "/partner.html",
-        "/privacy.html"
-      ],
-      "rank": 122
-    },
-    {
-      "priority": "low",
-      "area": "Social tags",
-      "page": "/",
-      "problem": "Missing Open Graph tags: og:url, og:type",
-      "fix": "Add the missing og: tags so Facebook/X previews look right.",
-      "detail": null,
-      "pages": [
-        "/"
-      ],
-      "rank": 123
+      "rank": 113
     }
   ],
   "note": "The site builds most casino cards with JavaScript, so this audit reads the raw HTML (what Google sees first) plus the casino links in common.js."
