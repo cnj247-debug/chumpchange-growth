@@ -76,6 +76,13 @@
       "high": 0,
       "medium": 7,
       "low": 4
+    },
+    {
+      "date": "2026-12-28",
+      "score": 0,
+      "high": 103,
+      "medium": 15,
+      "low": 5
     }
   ]
 }
