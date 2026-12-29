@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T22:03:46Z",
+  "generated": "2026-12-29T10:31:29Z",
   "site": "https://chumpchange.win",
   "score": 0,
   "pages_crawled": 40,
   "counts": {
     "high": 102,
     "medium": 9,
-    "low": 2
+    "low": 3
   },
   "links_checked": 144,
   "broken_links": [
@@ -896,6 +896,14 @@
       ]
     },
     {
+      "url": "https://track.americanluck.com/click?o=7&a=102659",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/americanluck.html"
+      ]
+    },
+    {
       "url": "https://track.fortunecoins.fun/click?o=1&a=102659&c=16",
       "status": 404,
       "error": null,
@@ -1098,7 +1106,7 @@
     {
       "url": "https://chumpchange.win/casinos.html",
       "status": 200,
-      "bytes": 17114,
+      "bytes": 17115,
       "title": "Sweepstakes Casinos: Signup & Daily Bonuses | Chump Change",
       "title_len": 58,
       "desc": "The full list of sweepstakes casinos with their free start-up bonus and daily login bonus, side by side. Filter by no-deposit, daily, and new. 18+.",
@@ -1244,7 +1252,7 @@
     {
       "url": "https://chumpchange.win/bonus/",
       "status": 200,
-      "bytes": 13021,
+      "bytes": 25209,
       "title": "Sweepstakes Casino Bonuses A to Z | Chump Change",
       "title_len": 48,
       "desc": "Signup and daily bonuses for 100 sweepstakes casinos, one page each. 18+.",
@@ -1265,7 +1273,10 @@
         "type": null
       },
       "twitter_card": "summary_large_image",
-      "jsonld_types": [],
+      "jsonld_types": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
       "imgs": 0
     },
     {
@@ -1358,11 +1369,11 @@
     {
       "url": "https://chumpchange.win/bonus/americanluck.html",
       "status": 200,
-      "bytes": 3288,
+      "bytes": 4408,
       "title": "American Luck Bonus: Signup Offer | Chump Change",
       "title_len": 48,
-      "desc": "American Luck signup bonus: 6 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 97,
+      "desc": "American Luck signup bonus: 70,000 GC + 6 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+      "desc_len": 109,
       "h1": [
         "American Luck bonus"
       ],
@@ -1373,7 +1384,7 @@
       "robots": null,
       "og": {
         "title": "American Luck Bonus: Signup Offer | Chump Change",
-        "description": "American Luck signup bonus: 6 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "description": "American Luck signup bonus: 70,000 GC + 6 SC. See redeem minimums, who runs it, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/americanluck.html",
         "type": null
@@ -2083,11 +2094,11 @@
     {
       "url": "https://chumpchange.win/bonus/fortunewins.html",
       "status": 200,
-      "bytes": 4403,
+      "bytes": 4623,
       "title": "Fortune Wins Bonus: Signup & Daily Offer | Chump Change",
       "title_len": 55,
-      "desc": "Fortune Wins signup bonus: 3,000 FC, daily bonus: 50 FC + 150K GC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 130,
+      "desc": "Fortune Wins signup bonus: 630,000 GC + 1,000 FC (Day 1); 3M GC + 3K FC (Week 1) + 20 Free Spins, daily bonus: 50 FC + 150K GC. See redeem minimums, who runs it, and what to check first. 18+.",
+      "desc_len": 191,
       "h1": [
         "Fortune Wins bonus"
       ],
@@ -2098,7 +2109,7 @@
       "robots": null,
       "og": {
         "title": "Fortune Wins Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Fortune Wins signup bonus: 3,000 FC, daily bonus: 50 FC + 150K GC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "description": "Fortune Wins signup bonus: 630,000 GC + 1,000 FC (Day 1); 3M GC + 3K FC (Week 1) + 20 Free Spins, daily bonus: 50 FC + 150K GC. See redeem minimums, who runs it, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/fortunewins.html",
         "type": null
@@ -3538,24 +3549,24 @@
     {
       "priority": "medium",
       "area": "Broken links",
+      "page": "/bonus/americanluck.html",
+      "problem": "Outbound link is dead (404): https://track.americanluck.com/click?o=7&a=102659",
+      "fix": "Fix or remove the link. If it's a casino, check whether it shut down or moved and update common.js.",
+      "detail": null,
+      "pages": [
+        "/bonus/americanluck.html"
+      ],
+      "rank": 110
+    },
+    {
+      "priority": "medium",
+      "area": "Broken links",
       "page": "/bonus/fortunewins.html",
       "problem": "Outbound link is dead (404): https://track.fortunecoins.fun/click?o=1&a=102659&c=16",
       "fix": "Fix or remove the link. If it's a casino, check whether it shut down or moved and update common.js.",
       "detail": null,
       "pages": [
         "/bonus/fortunewins.html"
-      ],
-      "rank": 110
-    },
-    {
-      "priority": "medium",
-      "area": "Structured data",
-      "page": "/bonus/",
-      "problem": "No structured data (JSON-LD)",
-      "fix": "Add a JSON-LD WebPage/Article block so Google can show rich results.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
       ],
       "rank": 111
     },
@@ -3571,6 +3582,18 @@
         "/bonus/"
       ],
       "rank": 112
+    },
+    {
+      "priority": "low",
+      "area": "Meta description",
+      "page": "/bonus/fortunewins.html",
+      "problem": "Meta description is 191 chars (cut off after ~160)",
+      "fix": "Trim to 70-160 characters.",
+      "detail": null,
+      "pages": [
+        "/bonus/fortunewins.html"
+      ],
+      "rank": 113
     },
     {
       "priority": "low",
@@ -3615,7 +3638,7 @@
         "/bonus/goldmachine.html",
         "/bonus/hellomillions.html"
       ],
-      "rank": 113
+      "rank": 114
     }
   ],
   "note": "The site builds most casino cards with JavaScript, so this audit reads the raw HTML (what Google sees first) plus the casino links in common.js."
