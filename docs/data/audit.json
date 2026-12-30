@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-29T10:31:29Z",
+  "generated": "2026-12-30T20:32:35Z",
   "site": "https://chumpchange.win",
   "score": 0,
   "pages_crawled": 40,
   "counts": {
-    "high": 102,
-    "medium": 9,
-    "low": 3
+    "high": 121,
+    "medium": 8,
+    "low": 4
   },
-  "links_checked": 144,
+  "links_checked": 179,
   "broken_links": [
     {
       "url": "https://chumpchange.win/bonus/casinos.html",
@@ -19,42 +19,55 @@
         "/bonus/ace.html",
         "/bonus/acebet.html",
         "/bonus/acornfun.html",
-        "/bonus/americanluck.html"
+        "/bonus/amazonjackpots.html"
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/ace.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/acebet.html",
+      "url": "https://chumpchange.win/bonus/bonus/mcluck.html",
       "status": 404,
       "error": null,
       "found_on": [
         "/bonus/",
-        "/bonus/chumba.html",
-        "/bonus/coinsbackcasino.html",
-        "/bonus/hellomillions.html"
+        "/bonus/ace.html",
+        "/bonus/acebet.html",
+        "/bonus/acornfun.html",
+        "/bonus/amazonjackpots.html"
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/acornfun.html",
+      "url": "https://chumpchange.win/bonus/bonus/playfame.html",
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/"
+        "/bonus/",
+        "/bonus/ace.html",
+        "/bonus/acebet.html",
+        "/bonus/acornfun.html",
+        "/bonus/amazonjackpots.html"
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/americanluck.html",
+      "url": "https://chumpchange.win/bonus/bonus/hellomillions.html",
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/"
+        "/bonus/",
+        "/bonus/ace.html",
+        "/bonus/acebet.html",
+        "/bonus/acornfun.html",
+        "/bonus/amazonjackpots.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/spinblitz.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/ace.html",
+        "/bonus/acebet.html",
+        "/bonus/acornfun.html",
+        "/bonus/amazonjackpots.html"
       ]
     },
     {
@@ -63,14 +76,59 @@
       "error": null,
       "found_on": [
         "/bonus/",
-        "/bonus/bangcoins.html",
-        "/bonus/cardcrush.html",
-        "/bonus/casinio.html",
-        "/bonus/chipnwin.html"
+        "/bonus/ace.html",
+        "/bonus/acornfun.html",
+        "/bonus/amazonjackpots.html",
+        "/bonus/americanluck.html"
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/bangcoins.html",
+      "url": "https://chumpchange.win/bonus/bonus/cashoomo.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/ace.html",
+        "/bonus/acornfun.html",
+        "/bonus/amazonjackpots.html",
+        "/bonus/americanluck.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/bigpirate.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/cashoomo.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/luckybunny.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/splashcoins.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/sweeeepus.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/rolla.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -82,7 +140,19 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/betr.html",
+      "url": "https://chumpchange.win/bonus/bonus/wowvegas.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/baba.html",
+        "/bonus/cardcrush.html",
+        "/bonus/casinio.html",
+        "/bonus/chipnwin.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/titantreasure.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -90,7 +160,7 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/bigpirate.html",
+      "url": "https://chumpchange.win/bonus/bonus/mrsmaple.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -98,11 +168,13 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/blitzmania.html",
+      "url": "https://chumpchange.win/bonus/bonus/rainbetus.html",
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/"
+        "/bonus/",
+        "/bonus/acebet.html",
+        "/bonus/chumba.html"
       ]
     },
     {
@@ -118,15 +190,332 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/casinio.html",
+      "url": "https://chumpchange.win/bonus/bonus/bracco.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/punt.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/rollza.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/amazonjackpots.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/bigshotgames.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/dealornodeal.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/spinfinite.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/spinsly.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/zonko.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/betzy.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/luckybuddha.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/fortunewins.html",
       "status": 404,
       "error": null,
       "found_on": [
         "/bonus/",
         "/bonus/baba.html",
         "/bonus/cardcrush.html",
-        "/bonus/chipnwin.html",
-        "/bonus/cidercasino.html"
+        "/bonus/casinio.html",
+        "/bonus/chipnwin.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/luckyme.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/upup.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/baba.html",
+        "/bonus/cardcrush.html",
+        "/bonus/casinio.html",
+        "/bonus/chipnwin.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/winera.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/stackr.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/baba.html",
+        "/bonus/cardcrush.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/zula.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/acebet.html",
+        "/bonus/chumba.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/sportzino.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/yaycasino.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/americanluck.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/luckparty.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/reelzappy.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/acebet.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/bangcoins.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/dimesweeps.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/farmspins.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/goldenhearts.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/lonestar.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/modo.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/myprize.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/newluck.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/realprize.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/speedsweeps.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/bangcoins.html",
+        "/bonus/dimesweeps.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/spinquest.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/thrillcoins.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/",
+        "/bonus/bangcoins.html",
+        "/bonus/dimesweeps.html"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/ace.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/acornfun.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/betr.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/blitzmania.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
+      ]
+    },
+    {
+      "url": "https://chumpchange.win/bonus/bonus/casinio.html",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus/"
       ]
     },
     {
@@ -142,11 +531,7 @@
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/",
-        "/bonus/baba.html",
-        "/bonus/cardcrush.html",
-        "/bonus/casinio.html",
-        "/bonus/cidercasino.html"
+        "/bonus/"
       ]
     },
     {
@@ -154,10 +539,7 @@
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/",
-        "/bonus/acebet.html",
-        "/bonus/coinsbackcasino.html",
-        "/bonus/hellomillions.html"
+        "/bonus/"
       ]
     },
     {
@@ -165,11 +547,7 @@
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/",
-        "/bonus/baba.html",
-        "/bonus/cardcrush.html",
-        "/bonus/casinio.html",
-        "/bonus/chipnwin.html"
+        "/bonus/"
       ]
     },
     {
@@ -177,11 +555,7 @@
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/",
-        "/bonus/baba.html",
-        "/bonus/cardcrush.html",
-        "/bonus/casinio.html",
-        "/bonus/chipnwin.html"
+        "/bonus/"
       ]
     },
     {
@@ -197,10 +571,7 @@
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/",
-        "/bonus/acebet.html",
-        "/bonus/chumba.html",
-        "/bonus/hellomillions.html"
+        "/bonus/"
       ]
     },
     {
@@ -253,14 +624,6 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/farmspins.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
       "url": "https://chumpchange.win/bonus/bonus/fliff.html",
       "status": 404,
       "error": null,
@@ -270,14 +633,6 @@
     },
     {
       "url": "https://chumpchange.win/bonus/bonus/fortunarush.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/fortunewins.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -306,25 +661,6 @@
       "error": null,
       "found_on": [
         "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/goldenhearts.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/hellomillions.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/",
-        "/bonus/acebet.html",
-        "/bonus/chumba.html",
-        "/bonus/coinsbackcasino.html"
       ]
     },
     {
@@ -380,27 +716,6 @@
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/",
-        "/bonus/acebet.html",
-        "/bonus/chumba.html",
-        "/bonus/coinsbackcasino.html"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/lonestar.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/",
-        "/bonus/acebet.html",
-        "/bonus/chumba.html"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/luckparty.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
         "/bonus/"
       ]
     },
@@ -417,9 +732,7 @@
       "status": 404,
       "error": null,
       "found_on": [
-        "/bonus/",
-        "/bonus/acebet.html",
-        "/bonus/chumba.html"
+        "/bonus/"
       ]
     },
     {
@@ -439,24 +752,7 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/mcluck.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/",
-        "/bonus/hellomillions.html"
-      ]
-    },
-    {
       "url": "https://chumpchange.win/bonus/bonus/megabonanza.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/modo.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -473,22 +769,6 @@
     },
     {
       "url": "https://chumpchange.win/bonus/bonus/moozi.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/myprize.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/newluck.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -528,15 +808,6 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/playfame.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/",
-        "/bonus/hellomillions.html"
-      ]
-    },
-    {
       "url": "https://chumpchange.win/bonus/bonus/pulsz.html",
       "status": 404,
       "error": null,
@@ -546,30 +817,6 @@
     },
     {
       "url": "https://chumpchange.win/bonus/bonus/pulszbingo.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/punt.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/rainbetus.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/realprize.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -598,15 +845,6 @@
       "error": null,
       "found_on": [
         "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/rolla.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/",
-        "/bonus/coinsbackcasino.html"
       ]
     },
     {
@@ -674,25 +912,6 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/speedsweeps.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/",
-        "/bonus/bangcoins.html",
-        "/bonus/dimesweeps.html"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/spinblitz.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/",
-        "/bonus/hellomillions.html"
-      ]
-    },
-    {
       "url": "https://chumpchange.win/bonus/bonus/spindoo.html",
       "status": 404,
       "error": null,
@@ -709,14 +928,6 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/spinquest.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
       "url": "https://chumpchange.win/bonus/bonus/spinsaga.html",
       "status": 404,
       "error": null,
@@ -725,23 +936,7 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/sportzino.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
       "url": "https://chumpchange.win/bonus/bonus/spree.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/stackr.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -785,25 +980,7 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/thrillcoins.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/",
-        "/bonus/bangcoins.html",
-        "/bonus/dimesweeps.html"
-      ]
-    },
-    {
       "url": "https://chumpchange.win/bonus/bonus/thrillz.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/upup.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -835,23 +1012,6 @@
       ]
     },
     {
-      "url": "https://chumpchange.win/bonus/bonus/wowvegas.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/",
-        "/bonus/coinsbackcasino.html"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/yaycasino.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
       "url": "https://chumpchange.win/bonus/bonus/yayz.html",
       "status": 404,
       "error": null,
@@ -861,14 +1021,6 @@
     },
     {
       "url": "https://chumpchange.win/bonus/bonus/yotta.html",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/"
-      ]
-    },
-    {
-      "url": "https://chumpchange.win/bonus/bonus/zula.html",
       "status": 404,
       "error": null,
       "found_on": [
@@ -891,8 +1043,48 @@
         "/bonus/ace.html",
         "/bonus/acebet.html",
         "/bonus/acornfun.html",
-        "/bonus/americanluck.html",
-        "/bonus/baba.html"
+        "/bonus/amazonjackpots.html",
+        "/bonus/americanluck.html"
+      ]
+    },
+    {
+      "url": "https://track.zulacasino.fun/click?o=3&a=102659",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus-links.html"
+      ]
+    },
+    {
+      "url": "https://track.yaycasino.fun/click?o=5&a=102659",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus-links.html"
+      ]
+    },
+    {
+      "url": "https://track.fortunecoins.fun/click?o=11&a=102659",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus-links.html"
+      ]
+    },
+    {
+      "url": "https://track.luckparty.com/click?o=8&a=102659",
+      "status": 404,
+      "error": null,
+      "found_on": [
+        "/bonus-links.html"
+      ]
+    },
+    {
+      "url": "https://acebet.cc/welcome/r/chumpchange",
+      "status": 500,
+      "error": null,
+      "found_on": [
+        "/bonus/acebet.html"
       ]
     },
     {
@@ -902,23 +1094,15 @@
       "found_on": [
         "/bonus/americanluck.html"
       ]
-    },
-    {
-      "url": "https://track.fortunecoins.fun/click?o=1&a=102659&c=16",
-      "status": 404,
-      "error": null,
-      "found_on": [
-        "/bonus/fortunewins.html"
-      ]
     }
   ],
   "bot_blocked_links": [
     {
-      "url": "https://www.babacasino.com",
+      "url": "https://go.sweepsaffiliate.com/c/mm8ebthk",
       "status": 403,
       "error": null,
       "found_on": [
-        "/bonus/baba.html"
+        "/bonus/betzy.html"
       ]
     },
     {
@@ -938,14 +1122,6 @@
       ]
     },
     {
-      "url": "https://www.chumbacasino.com",
-      "status": 403,
-      "error": null,
-      "found_on": [
-        "/bonus/chumba.html"
-      ]
-    },
-    {
       "url": "https://clubs.poker",
       "status": 403,
       "error": null,
@@ -954,11 +1130,19 @@
       ]
     },
     {
-      "url": "https://globalpoker.com",
+      "url": "https://coinz.us",
       "status": 403,
       "error": null,
       "found_on": [
-        "/bonus/globalpoker.html"
+        "/bonus/coinz.html"
+      ]
+    },
+    {
+      "url": "https://farmspins.com/?referral_code=e1b45772a6257783",
+      "status": 403,
+      "error": null,
+      "found_on": [
+        "/bonus/farmspins.html"
       ]
     }
   ],
@@ -967,6 +1151,7 @@
     "https://chumpchange.win/",
     "https://chumpchange.win/casinos.html",
     "https://chumpchange.win/drops.html",
+    "https://chumpchange.win/bonus-links.html",
     "https://chumpchange.win/school.html",
     "https://chumpchange.win/partner.html",
     "https://chumpchange.win/privacy.html",
@@ -974,13 +1159,18 @@
     "https://chumpchange.win/bonus/ace.html",
     "https://chumpchange.win/bonus/acebet.html",
     "https://chumpchange.win/bonus/acornfun.html",
+    "https://chumpchange.win/bonus/amazonjackpots.html",
     "https://chumpchange.win/bonus/americanluck.html",
     "https://chumpchange.win/bonus/baba.html",
     "https://chumpchange.win/bonus/bangcoins.html",
     "https://chumpchange.win/bonus/betr.html",
+    "https://chumpchange.win/bonus/betzy.html",
     "https://chumpchange.win/bonus/bigpirate.html",
+    "https://chumpchange.win/bonus/bigshotgames.html",
     "https://chumpchange.win/bonus/blitzmania.html",
+    "https://chumpchange.win/bonus/bracco.html",
     "https://chumpchange.win/bonus/cardcrush.html",
+    "https://chumpchange.win/bonus/cashoomo.html",
     "https://chumpchange.win/bonus/casinio.html",
     "https://chumpchange.win/bonus/chanced.html",
     "https://chumpchange.win/bonus/chipnwin.html",
@@ -994,6 +1184,7 @@
     "https://chumpchange.win/bonus/crazycoins.html",
     "https://chumpchange.win/bonus/crowncoins.html",
     "https://chumpchange.win/bonus/dara.html",
+    "https://chumpchange.win/bonus/dealornodeal.html",
     "https://chumpchange.win/bonus/dimesweeps.html",
     "https://chumpchange.win/bonus/farmspins.html",
     "https://chumpchange.win/bonus/fliff.html",
@@ -1014,7 +1205,10 @@
     "https://chumpchange.win/bonus/lonestar.html",
     "https://chumpchange.win/bonus/luckparty.html",
     "https://chumpchange.win/bonus/luckybitsvegas.html",
+    "https://chumpchange.win/bonus/luckybuddha.html",
+    "https://chumpchange.win/bonus/luckybunny.html",
     "https://chumpchange.win/bonus/luckylandcasino.html",
+    "https://chumpchange.win/bonus/luckyme.html",
     "https://chumpchange.win/bonus/luckyrush.html",
     "https://chumpchange.win/bonus/lunaland.html",
     "https://chumpchange.win/bonus/mcluck.html",
@@ -1022,6 +1216,7 @@
     "https://chumpchange.win/bonus/modo.html",
     "https://chumpchange.win/bonus/mojogo.html",
     "https://chumpchange.win/bonus/moozi.html",
+    "https://chumpchange.win/bonus/mrsmaple.html",
     "https://chumpchange.win/bonus/myprize.html",
     "https://chumpchange.win/bonus/newluck.html",
     "https://chumpchange.win/bonus/novig.html",
@@ -1035,9 +1230,11 @@
     "https://chumpchange.win/bonus/rainbetus.html",
     "https://chumpchange.win/bonus/realprize.html",
     "https://chumpchange.win/bonus/rebet.html",
+    "https://chumpchange.win/bonus/reelzappy.html",
     "https://chumpchange.win/bonus/retrowins.html",
     "https://chumpchange.win/bonus/richsweeps.html",
     "https://chumpchange.win/bonus/rolla.html",
+    "https://chumpchange.win/bonus/rollza.html",
     "https://chumpchange.win/bonus/rubysweeps.html",
     "https://chumpchange.win/bonus/runeriches.html",
     "https://chumpchange.win/bonus/scrooge.html",
@@ -1049,26 +1246,33 @@
     "https://chumpchange.win/bonus/speedsweeps.html",
     "https://chumpchange.win/bonus/spinblitz.html",
     "https://chumpchange.win/bonus/spindoo.html",
+    "https://chumpchange.win/bonus/spinfinite.html",
     "https://chumpchange.win/bonus/spinpals.html",
     "https://chumpchange.win/bonus/spinquest.html",
     "https://chumpchange.win/bonus/spinsaga.html",
+    "https://chumpchange.win/bonus/spinsly.html",
+    "https://chumpchange.win/bonus/splashcoins.html",
     "https://chumpchange.win/bonus/sportzino.html",
     "https://chumpchange.win/bonus/spree.html",
     "https://chumpchange.win/bonus/stackr.html",
+    "https://chumpchange.win/bonus/sweeeepus.html",
     "https://chumpchange.win/bonus/sweepsroyal.html",
     "https://chumpchange.win/bonus/sweepstakescasino.html",
     "https://chumpchange.win/bonus/sweetsweeps.html",
     "https://chumpchange.win/bonus/taosweeps.html",
     "https://chumpchange.win/bonus/thrillcoins.html",
     "https://chumpchange.win/bonus/thrillz.html",
+    "https://chumpchange.win/bonus/titantreasure.html",
     "https://chumpchange.win/bonus/upup.html",
     "https://chumpchange.win/bonus/vegasbuilder.html",
     "https://chumpchange.win/bonus/victoryrush.html",
     "https://chumpchange.win/bonus/winbonanza.html",
+    "https://chumpchange.win/bonus/winera.html",
     "https://chumpchange.win/bonus/wowvegas.html",
     "https://chumpchange.win/bonus/yaycasino.html",
     "https://chumpchange.win/bonus/yayz.html",
     "https://chumpchange.win/bonus/yotta.html",
+    "https://chumpchange.win/bonus/zonko.html",
     "https://chumpchange.win/bonus/zula.html",
     "https://chumpchange.win/bonus/zumbacards.html"
   ],
@@ -1076,13 +1280,13 @@
     {
       "url": "https://chumpchange.win/",
       "status": 200,
-      "bytes": 5669,
-      "title": "Free Sweeps Coins & Daily Bonuses | Chump Change",
-      "title_len": 48,
-      "desc": "Every sweepstakes casino no-deposit bonus and daily free play in one place, checked nightly. Create a free profile, track your streak, and grab today's drops.",
-      "desc_len": 158,
+      "bytes": 5992,
+      "title": "Free Sweeps Coins & Daily Offers | Chump Change",
+      "title_len": 47,
+      "desc": "Every free-to-play social games welcome offer and daily free coins in one place, checked nightly. Create a free profile, track your streak, and grab today's drops.",
+      "desc_len": 163,
       "h1": [
-        "Free Sweeps Coinsevery single day."
+        "Turning chump change into dolla $ yo !!"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/",
@@ -1090,9 +1294,9 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Free Sweeps Coins & Daily Bonuses | Chump Change",
-        "description": "Every sweepstakes casino no-deposit bonus and daily free play in one place, checked nightly. Create a free profile, track your streak, and grab today's drops.",
-        "image": "https://chumpchange.win/assets/art-banner.jpg",
+        "title": "Free Sweeps Coins & Daily Offers | Chump Change",
+        "description": "Every free-to-play social games welcome offer and daily free coins in one place, checked nightly. Create a free profile, track your streak, and grab today's drops.",
+        "image": "https://chumpchange.win/assets/art-banner-newmotto.jpg",
         "url": "https://chumpchange.win/",
         "type": "website"
       },
@@ -1106,13 +1310,13 @@
     {
       "url": "https://chumpchange.win/casinos.html",
       "status": 200,
-      "bytes": 17115,
-      "title": "Sweepstakes Casinos: Signup & Daily Bonuses | Chump Change",
-      "title_len": 58,
-      "desc": "The full list of sweepstakes casinos with their free start-up bonus and daily login bonus, side by side. Filter by no-deposit, daily, and new. 18+.",
-      "desc_len": 147,
+      "bytes": 18919,
+      "title": "Social Games Directory: Sign-Up & Daily Offers | Chump Change",
+      "title_len": 61,
+      "desc": "The full list of free-to-play social games sites with their welcome offer and daily free coins, side by side. Filter by free sign-up, daily, and new. 18+.",
+      "desc_len": 154,
       "h1": [
-        "Every Sweepstakes Casino"
+        "Every Social Games Site"
       ],
       "h2": 0,
       "canonical": "https://chumpchange.win/casinos.html",
@@ -1120,8 +1324,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Sweepstakes Casinos: Signup & Daily Bonuses | Chump Change",
-        "description": "The full list of sweepstakes casinos with their free start-up bonus and daily login bonus, side by side. Filter by no-deposit, daily, and new. 18+.",
+        "title": "Social Games Directory: Sign-Up & Daily Offers | Chump Change",
+        "description": "The full list of free-to-play social games sites with their welcome offer and daily free coins, side by side. Filter by free sign-up, daily, and new. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/casinos.html",
         "type": "website"
@@ -1136,11 +1340,11 @@
     {
       "url": "https://chumpchange.win/drops.html",
       "status": 200,
-      "bytes": 5060,
-      "title": "Today's Free Spins & Daily Bonus Drops | Chump Change",
+      "bytes": 5362,
+      "title": "Today's Free Spins & Daily Offer Drops | Chump Change",
       "title_len": 53,
-      "desc": "A live feed of sweepstakes casino free spins, daily login bonuses, and no-deposit drops, plus a daily checklist to claim them all. 18+.",
-      "desc_len": 135,
+      "desc": "A live feed of social games free spins, daily login offers, and free sign-up drops, plus a daily checklist to claim them all. 18+.",
+      "desc_len": 130,
       "h1": [
         "Today'sDrops"
       ],
@@ -1150,8 +1354,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Today's Free Spins & Daily Bonus Drops | Chump Change",
-        "description": "A live feed of sweepstakes casino free spins, daily login bonuses, and no-deposit drops, plus a daily checklist to claim them all. 18+.",
+        "title": "Today's Free Spins & Daily Offer Drops | Chump Change",
+        "description": "A live feed of social games free spins, daily login offers, and free sign-up drops, plus a daily checklist to claim them all. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/drops.html",
         "type": "website"
@@ -1163,13 +1367,43 @@
       "imgs": 0
     },
     {
+      "url": "https://chumpchange.win/bonus-links.html",
+      "status": 200,
+      "bytes": 13597,
+      "title": "Daily Offer Links & Promos | Chump Change",
+      "title_len": 41,
+      "desc": "Limited-time social games offer links and promos, checked through the day and listed newest first. 18+.",
+      "desc_len": 103,
+      "h1": [
+        "Offer links & promos"
+      ],
+      "h2": 9,
+      "canonical": "https://chumpchange.win/bonus-links.html",
+      "lang": "en",
+      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "robots": null,
+      "og": {
+        "title": "Daily Offer Links & Promos | Chump Change",
+        "description": "Limited-time social games offer links and promos, checked through the day and listed newest first. 18+.",
+        "image": "https://chumpchange.win/assets/art-banner.jpg",
+        "url": "https://chumpchange.win/bonus-links.html",
+        "type": null
+      },
+      "twitter_card": "summary_large_image",
+      "jsonld_types": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "imgs": 0
+    },
+    {
       "url": "https://chumpchange.win/school.html",
       "status": 200,
-      "bytes": 9958,
-      "title": "Rookie School: How Sweepstakes Casinos Work | Chump Change",
-      "title_len": 58,
-      "desc": "Learn Gold Coins vs Sweeps Coins, no-deposit and daily bonuses, playthrough, redemptions, mail-in entries, and state rules in 8 quick lessons. 18+.",
-      "desc_len": 147,
+      "bytes": 10083,
+      "title": "Rookie School: How Social Sweepstakes Games Work | Chump Change",
+      "title_len": 63,
+      "desc": "Learn Gold Coins vs Sweeps Coins, free sign-up and daily offers, playthrough, redemptions, mail-in entries, and state rules in 8 quick lessons. 18+.",
+      "desc_len": 148,
       "h1": [
         "Don't bea chump."
       ],
@@ -1179,8 +1413,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Rookie School: How Sweepstakes Casinos Work | Chump Change",
-        "description": "Learn Gold Coins vs Sweeps Coins, no-deposit and daily bonuses, playthrough, redemptions, mail-in entries, and state rules in 8 quick lessons. 18+.",
+        "title": "Rookie School: How Social Sweepstakes Games Work | Chump Change",
+        "description": "Learn Gold Coins vs Sweeps Coins, free sign-up and daily offers, playthrough, redemptions, mail-in entries, and state rules in 8 quick lessons. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/school.html",
         "type": "website"
@@ -1194,11 +1428,11 @@
     {
       "url": "https://chumpchange.win/partner.html",
       "status": 200,
-      "bytes": 7283,
+      "bytes": 7423,
       "title": "Sponsors & Partners | Legal | Chump Change",
       "title_len": 42,
-      "desc": "How Chump Change works, our affiliate disclosure, and how casinos, streamers, and partners can work with us.",
-      "desc_len": 108,
+      "desc": "How Chump Change works, our affiliate disclosure, and how social games sites, streamers, and partners can work with us.",
+      "desc_len": 119,
       "h1": [
         "Sponsors & Partners"
       ],
@@ -1209,7 +1443,7 @@
       "robots": null,
       "og": {
         "title": "Sponsors & Partners | Legal | Chump Change",
-        "description": "How Chump Change works, our affiliate disclosure, and how casinos, streamers, and partners can work with us.",
+        "description": "How Chump Change works, our affiliate disclosure, and how social games sites, streamers, and partners can work with us.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/partner.html",
         "type": "website"
@@ -1223,7 +1457,7 @@
     {
       "url": "https://chumpchange.win/privacy.html",
       "status": 200,
-      "bytes": 5045,
+      "bytes": 5270,
       "title": "Privacy Policy: What We Collect | Chump Change",
       "title_len": 46,
       "desc": "What Chump Change collects, where it is stored, and how to have your email removed from our list.",
@@ -1252,13 +1486,13 @@
     {
       "url": "https://chumpchange.win/bonus/",
       "status": 200,
-      "bytes": 25209,
-      "title": "Sweepstakes Casino Bonuses A to Z | Chump Change",
-      "title_len": 48,
-      "desc": "Signup and daily bonuses for 100 sweepstakes casinos, one page each. 18+.",
-      "desc_len": 73,
+      "bytes": 32532,
+      "title": "Social Games Offers A to Z | Chump Change",
+      "title_len": 41,
+      "desc": "Sign-up and daily offers for 119 free-to-play social games sites, one page each. 18+.",
+      "desc_len": 85,
       "h1": [
-        "Casino bonuses A to Z"
+        "Social games offers A to Z"
       ],
       "h2": 0,
       "canonical": "https://chumpchange.win/bonus/",
@@ -1266,8 +1500,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Sweepstakes Casino Bonuses A to Z | Chump Change",
-        "description": "Signup and daily bonuses for 100 sweepstakes casinos, one page each. 18+.",
+        "title": "Social Games Offers A to Z | Chump Change",
+        "description": "Sign-up and daily offers for 119 free-to-play social games sites, one page each. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/",
         "type": null
@@ -1282,22 +1516,22 @@
     {
       "url": "https://chumpchange.win/bonus/ace.html",
       "status": 200,
-      "bytes": 3165,
-      "title": "Ace Bonus: Signup Offer | Chump Change",
+      "bytes": 4578,
+      "title": "Ace Offer: Sign-Up Info | Chump Change",
       "title_len": 38,
-      "desc": "Ace signup bonus: 2.5 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 89,
+      "desc": "Ace sign-up offer: 2.5 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 94,
       "h1": [
-        "Ace bonus"
+        "Ace welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/ace.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Ace Bonus: Signup Offer | Chump Change",
-        "description": "Ace signup bonus: 2.5 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Ace Offer: Sign-Up Info | Chump Change",
+        "description": "Ace sign-up offer: 2.5 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/ace.html",
         "type": null
@@ -1311,13 +1545,13 @@
     {
       "url": "https://chumpchange.win/bonus/acebet.html",
       "status": 200,
-      "bytes": 4132,
-      "title": "AceBet Bonus: Daily Offer | Chump Change",
-      "title_len": 40,
-      "desc": "AceBet daily bonus: 1 SC daily. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 95,
+      "bytes": 5085,
+      "title": "AceBet Offer: Daily Info | Chump Change",
+      "title_len": 39,
+      "desc": "AceBet daily offer: 1 SC daily. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 99,
       "h1": [
-        "AceBet bonus"
+        "AceBet welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/acebet.html",
@@ -1325,8 +1559,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "AceBet Bonus: Daily Offer | Chump Change",
-        "description": "AceBet daily bonus: 1 SC daily. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "AceBet Offer: Daily Info | Chump Change",
+        "description": "AceBet daily offer: 1 SC daily. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/acebet.html",
         "type": null
@@ -1340,22 +1574,22 @@
     {
       "url": "https://chumpchange.win/bonus/acornfun.html",
       "status": 200,
-      "bytes": 3231,
-      "title": "AcornFun Bonus: Signup Offer | Chump Change",
+      "bytes": 4649,
+      "title": "AcornFun Offer: Sign-Up Info | Chump Change",
       "title_len": 43,
-      "desc": "AcornFun signup bonus: 0.3 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 94,
+      "desc": "AcornFun sign-up offer: 0.3 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 99,
       "h1": [
-        "AcornFun bonus"
+        "AcornFun welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/acornfun.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "AcornFun Bonus: Signup Offer | Chump Change",
-        "description": "AcornFun signup bonus: 0.3 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "AcornFun Offer: Sign-Up Info | Chump Change",
+        "description": "AcornFun sign-up offer: 0.3 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/acornfun.html",
         "type": null
@@ -1367,24 +1601,53 @@
       "imgs": 0
     },
     {
+      "url": "https://chumpchange.win/bonus/amazonjackpots.html",
+      "status": 200,
+      "bytes": 5038,
+      "title": "Amazon Jackpots Offer: Welcome Info | Chump Change",
+      "title_len": 50,
+      "desc": "Amazon Jackpots check site for current offers. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 114,
+      "h1": [
+        "Amazon Jackpots welcome offer"
+      ],
+      "h2": 3,
+      "canonical": "https://chumpchange.win/bonus/amazonjackpots.html",
+      "lang": "en",
+      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "robots": null,
+      "og": {
+        "title": "Amazon Jackpots Offer: Welcome Info | Chump Change",
+        "description": "Amazon Jackpots check site for current offers. See redeem minimums, excluded states, and what to check first. 18+.",
+        "image": "https://chumpchange.win/assets/art-banner.jpg",
+        "url": "https://chumpchange.win/bonus/amazonjackpots.html",
+        "type": null
+      },
+      "twitter_card": "summary_large_image",
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
+      "imgs": 0
+    },
+    {
       "url": "https://chumpchange.win/bonus/americanluck.html",
       "status": 200,
-      "bytes": 4408,
-      "title": "American Luck Bonus: Signup Offer | Chump Change",
+      "bytes": 4946,
+      "title": "American Luck Offer: Sign-Up Info | Chump Change",
       "title_len": 48,
-      "desc": "American Luck signup bonus: 70,000 GC + 6 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 109,
+      "desc": "American Luck sign-up offer: 70,000 GC + 6 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 114,
       "h1": [
-        "American Luck bonus"
+        "American Luck welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/americanluck.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "American Luck Bonus: Signup Offer | Chump Change",
-        "description": "American Luck signup bonus: 70,000 GC + 6 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "American Luck Offer: Sign-Up Info | Chump Change",
+        "description": "American Luck sign-up offer: 70,000 GC + 6 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/americanluck.html",
         "type": null
@@ -1398,13 +1661,13 @@
     {
       "url": "https://chumpchange.win/bonus/baba.html",
       "status": 200,
-      "bytes": 3993,
-      "title": "Baba Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5216,
+      "title": "Baba Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 47,
-      "desc": "Baba signup bonus: 2 SC, daily bonus: 0.5 SC, up to 1.5. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 120,
+      "desc": "Baba sign-up offer: 2 SC, daily offer: 0.5 SC, up to 1.5. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 125,
       "h1": [
-        "Baba bonus"
+        "Baba welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/baba.html",
@@ -1412,8 +1675,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Baba Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Baba signup bonus: 2 SC, daily bonus: 0.5 SC, up to 1.5. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Baba Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Baba sign-up offer: 2 SC, daily offer: 0.5 SC, up to 1.5. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/baba.html",
         "type": null
@@ -1427,13 +1690,13 @@
     {
       "url": "https://chumpchange.win/bonus/bangcoins.html",
       "status": 200,
-      "bytes": 4213,
-      "title": "BangCoins Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5200,
+      "title": "BangCoins Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 52,
-      "desc": "BangCoins signup bonus: 1 SC, daily bonus: Wheel, up to 20 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 126,
+      "desc": "BangCoins sign-up offer: 1 SC, daily offer: Wheel, up to 20 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 131,
       "h1": [
-        "BangCoins bonus"
+        "BangCoins welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/bangcoins.html",
@@ -1441,8 +1704,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "BangCoins Bonus: Signup & Daily Offer | Chump Change",
-        "description": "BangCoins signup bonus: 1 SC, daily bonus: Wheel, up to 20 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "BangCoins Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "BangCoins sign-up offer: 1 SC, daily offer: Wheel, up to 20 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/bangcoins.html",
         "type": null
@@ -1456,22 +1719,22 @@
     {
       "url": "https://chumpchange.win/bonus/betr.html",
       "status": 200,
-      "bytes": 3191,
-      "title": "Betr Bonus: Signup Offer | Chump Change",
+      "bytes": 4637,
+      "title": "Betr Offer: Sign-Up Info | Chump Change",
       "title_len": 39,
-      "desc": "Betr signup bonus: $10 Bonus. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 93,
+      "desc": "Betr sign-up offer: $10 Welcome Offer. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 106,
       "h1": [
-        "Betr bonus"
+        "Betr welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/betr.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Betr Bonus: Signup Offer | Chump Change",
-        "description": "Betr signup bonus: $10 Bonus. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Betr Offer: Sign-Up Info | Chump Change",
+        "description": "Betr sign-up offer: $10 Welcome Offer. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/betr.html",
         "type": null
@@ -1483,24 +1746,53 @@
       "imgs": 0
     },
     {
+      "url": "https://chumpchange.win/bonus/betzy.html",
+      "status": 200,
+      "bytes": 5071,
+      "title": "Betzy Offer: Sign-Up Info | Chump Change",
+      "title_len": 40,
+      "desc": "Betzy sign-up offer: 10,000 GC + 2 SC on sign-up. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 117,
+      "h1": [
+        "Betzy welcome offer"
+      ],
+      "h2": 3,
+      "canonical": "https://chumpchange.win/bonus/betzy.html",
+      "lang": "en",
+      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "robots": null,
+      "og": {
+        "title": "Betzy Offer: Sign-Up Info | Chump Change",
+        "description": "Betzy sign-up offer: 10,000 GC + 2 SC on sign-up. See redeem minimums, excluded states, and what to check first. 18+.",
+        "image": "https://chumpchange.win/assets/art-banner.jpg",
+        "url": "https://chumpchange.win/bonus/betzy.html",
+        "type": null
+      },
+      "twitter_card": "summary_large_image",
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
+      "imgs": 0
+    },
+    {
       "url": "https://chumpchange.win/bonus/bigpirate.html",
       "status": 200,
-      "bytes": 3246,
-      "title": "Big Pirate Bonus: Signup Offer | Chump Change",
+      "bytes": 4867,
+      "title": "Big Pirate Offer: Sign-Up Info | Chump Change",
       "title_len": 45,
-      "desc": "Big Pirate signup bonus: 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 94,
+      "desc": "Big Pirate sign-up offer: 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 99,
       "h1": [
-        "Big Pirate bonus"
+        "Big Pirate welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/bigpirate.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Big Pirate Bonus: Signup Offer | Chump Change",
-        "description": "Big Pirate signup bonus: 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Big Pirate Offer: Sign-Up Info | Chump Change",
+        "description": "Big Pirate sign-up offer: 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/bigpirate.html",
         "type": null
@@ -1512,24 +1804,53 @@
       "imgs": 0
     },
     {
+      "url": "https://chumpchange.win/bonus/bigshotgames.html",
+      "status": 200,
+      "bytes": 5027,
+      "title": "Big Shot Games Offer: Welcome Info | Chump Change",
+      "title_len": 49,
+      "desc": "Big Shot Games check site for current offers. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 113,
+      "h1": [
+        "Big Shot Games welcome offer"
+      ],
+      "h2": 3,
+      "canonical": "https://chumpchange.win/bonus/bigshotgames.html",
+      "lang": "en",
+      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "robots": null,
+      "og": {
+        "title": "Big Shot Games Offer: Welcome Info | Chump Change",
+        "description": "Big Shot Games check site for current offers. See redeem minimums, excluded states, and what to check first. 18+.",
+        "image": "https://chumpchange.win/assets/art-banner.jpg",
+        "url": "https://chumpchange.win/bonus/bigshotgames.html",
+        "type": null
+      },
+      "twitter_card": "summary_large_image",
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
+      "imgs": 0
+    },
+    {
       "url": "https://chumpchange.win/bonus/blitzmania.html",
       "status": 200,
-      "bytes": 3251,
-      "title": "BlitzMania Bonus: Signup Offer | Chump Change",
+      "bytes": 4671,
+      "title": "BlitzMania Offer: Sign-Up Info | Chump Change",
       "title_len": 45,
-      "desc": "BlitzMania signup bonus: 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 94,
+      "desc": "BlitzMania sign-up offer: 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 99,
       "h1": [
-        "BlitzMania bonus"
+        "BlitzMania welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/blitzmania.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "BlitzMania Bonus: Signup Offer | Chump Change",
-        "description": "BlitzMania signup bonus: 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "BlitzMania Offer: Sign-Up Info | Chump Change",
+        "description": "BlitzMania sign-up offer: 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/blitzmania.html",
         "type": null
@@ -1541,15 +1862,44 @@
       "imgs": 0
     },
     {
+      "url": "https://chumpchange.win/bonus/bracco.html",
+      "status": 200,
+      "bytes": 4864,
+      "title": "Bracco Offer: Sign-Up Info | Chump Change",
+      "title_len": 41,
+      "desc": "Bracco sign-up offer: Free $5. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 98,
+      "h1": [
+        "Bracco welcome offer"
+      ],
+      "h2": 3,
+      "canonical": "https://chumpchange.win/bonus/bracco.html",
+      "lang": "en",
+      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "robots": null,
+      "og": {
+        "title": "Bracco Offer: Sign-Up Info | Chump Change",
+        "description": "Bracco sign-up offer: Free $5. See redeem minimums, excluded states, and what to check first. 18+.",
+        "image": "https://chumpchange.win/assets/art-banner.jpg",
+        "url": "https://chumpchange.win/bonus/bracco.html",
+        "type": null
+      },
+      "twitter_card": "summary_large_image",
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
+      "imgs": 0
+    },
+    {
       "url": "https://chumpchange.win/bonus/cardcrush.html",
       "status": 200,
-      "bytes": 3971,
-      "title": "Card Crush Bonus: Signup Offer | Chump Change",
+      "bytes": 4988,
+      "title": "Card Crush Offer: Sign-Up Info | Chump Change",
       "title_len": 45,
-      "desc": "Card Crush signup bonus: 2 MC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 94,
+      "desc": "Card Crush sign-up offer: 2 MC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 99,
       "h1": [
-        "Card Crush bonus"
+        "Card Crush welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/cardcrush.html",
@@ -1557,8 +1907,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Card Crush Bonus: Signup Offer | Chump Change",
-        "description": "Card Crush signup bonus: 2 MC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Card Crush Offer: Sign-Up Info | Chump Change",
+        "description": "Card Crush sign-up offer: 2 MC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/cardcrush.html",
         "type": null
@@ -1570,15 +1920,44 @@
       "imgs": 0
     },
     {
+      "url": "https://chumpchange.win/bonus/cashoomo.html",
+      "status": 200,
+      "bytes": 4964,
+      "title": "Cashoomo Offer: Welcome Info | Chump Change",
+      "title_len": 43,
+      "desc": "Cashoomo check site for current offers. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 107,
+      "h1": [
+        "Cashoomo welcome offer"
+      ],
+      "h2": 3,
+      "canonical": "https://chumpchange.win/bonus/cashoomo.html",
+      "lang": "en",
+      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "robots": null,
+      "og": {
+        "title": "Cashoomo Offer: Welcome Info | Chump Change",
+        "description": "Cashoomo check site for current offers. See redeem minimums, excluded states, and what to check first. 18+.",
+        "image": "https://chumpchange.win/assets/art-banner.jpg",
+        "url": "https://chumpchange.win/bonus/cashoomo.html",
+        "type": null
+      },
+      "twitter_card": "summary_large_image",
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
+      "imgs": 0
+    },
+    {
       "url": "https://chumpchange.win/bonus/casinio.html",
       "status": 200,
-      "bytes": 3979,
-      "title": "Casinio Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 4954,
+      "title": "Casinio Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 50,
-      "desc": "Casinio signup bonus: 4 SC, daily bonus: Streak, from 5K GC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 124,
+      "desc": "Casinio sign-up offer: 4 SC, daily offer: Streak, from 5K GC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 129,
       "h1": [
-        "Casinio bonus"
+        "Casinio welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/casinio.html",
@@ -1586,8 +1965,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Casinio Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Casinio signup bonus: 4 SC, daily bonus: Streak, from 5K GC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Casinio Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Casinio sign-up offer: 4 SC, daily offer: Streak, from 5K GC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/casinio.html",
         "type": null
@@ -1601,22 +1980,22 @@
     {
       "url": "https://chumpchange.win/bonus/chanced.html",
       "status": 200,
-      "bytes": 3209,
-      "title": "Chanced Bonus: Signup Offer | Chump Change",
+      "bytes": 4626,
+      "title": "Chanced Offer: Sign-Up Info | Chump Change",
       "title_len": 42,
-      "desc": "Chanced signup bonus: 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 91,
+      "desc": "Chanced sign-up offer: 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 96,
       "h1": [
-        "Chanced bonus"
+        "Chanced welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/chanced.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Chanced Bonus: Signup Offer | Chump Change",
-        "description": "Chanced signup bonus: 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Chanced Offer: Sign-Up Info | Chump Change",
+        "description": "Chanced sign-up offer: 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/chanced.html",
         "type": null
@@ -1630,13 +2009,13 @@
     {
       "url": "https://chumpchange.win/bonus/chipnwin.html",
       "status": 200,
-      "bytes": 4038,
-      "title": "ChipNWin Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5020,
+      "title": "ChipNWin Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 51,
-      "desc": "ChipNWin signup bonus: 30 Crystals, daily bonus: 0.2 SC + 3K GC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 128,
+      "desc": "ChipNWin sign-up offer: 30 Crystals, daily offer: 0.2 SC + 3K GC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 133,
       "h1": [
-        "ChipNWin bonus"
+        "ChipNWin welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/chipnwin.html",
@@ -1644,8 +2023,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "ChipNWin Bonus: Signup & Daily Offer | Chump Change",
-        "description": "ChipNWin signup bonus: 30 Crystals, daily bonus: 0.2 SC + 3K GC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "ChipNWin Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "ChipNWin sign-up offer: 30 Crystals, daily offer: 0.2 SC + 3K GC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/chipnwin.html",
         "type": null
@@ -1659,13 +2038,13 @@
     {
       "url": "https://chumpchange.win/bonus/chumba.html",
       "status": 200,
-      "bytes": 4071,
-      "title": "Chumba Casino Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5038,
+      "title": "Chumba Casino Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 56,
-      "desc": "Chumba Casino signup bonus: 2 SC, daily bonus: 1 SC daily. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 122,
+      "desc": "Chumba Casino sign-up offer: 2 SC, daily offer: 1 SC daily. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 127,
       "h1": [
-        "Chumba Casino bonus"
+        "Chumba Casino welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/chumba.html",
@@ -1673,8 +2052,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Chumba Casino Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Chumba Casino signup bonus: 2 SC, daily bonus: 1 SC daily. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Chumba Casino Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Chumba Casino sign-up offer: 2 SC, daily offer: 1 SC daily. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/chumba.html",
         "type": null
@@ -1688,13 +2067,13 @@
     {
       "url": "https://chumpchange.win/bonus/cidercasino.html",
       "status": 200,
-      "bytes": 4047,
-      "title": "Cider Casino Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5035,
+      "title": "Cider Casino Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 55,
-      "desc": "Cider Casino signup bonus: 0.3 SC, daily bonus: 0.3 SC, streak to 0.6. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 134,
+      "desc": "Cider Casino sign-up offer: 0.3 SC, daily offer: 0.3 SC, streak to 0.6. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 139,
       "h1": [
-        "Cider Casino bonus"
+        "Cider Casino welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/cidercasino.html",
@@ -1702,8 +2081,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Cider Casino Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Cider Casino signup bonus: 0.3 SC, daily bonus: 0.3 SC, streak to 0.6. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Cider Casino Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Cider Casino sign-up offer: 0.3 SC, daily offer: 0.3 SC, streak to 0.6. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/cidercasino.html",
         "type": null
@@ -1717,13 +2096,13 @@
     {
       "url": "https://chumpchange.win/bonus/clubs.html",
       "status": 200,
-      "bytes": 3981,
-      "title": "Clubs Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 4950,
+      "title": "Clubs Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 48,
-      "desc": "Clubs signup bonus: 10 Spins, daily bonus: 0.2-0.5 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 118,
+      "desc": "Clubs sign-up offer: 10 Spins, daily offer: 0.2-0.5 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 123,
       "h1": [
-        "Clubs bonus"
+        "Clubs welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/clubs.html",
@@ -1731,8 +2110,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Clubs Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Clubs signup bonus: 10 Spins, daily bonus: 0.2-0.5 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Clubs Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Clubs sign-up offer: 10 Spins, daily offer: 0.2-0.5 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/clubs.html",
         "type": null
@@ -1746,13 +2125,13 @@
     {
       "url": "https://chumpchange.win/bonus/coinsbackcasino.html",
       "status": 200,
-      "bytes": 4087,
-      "title": "CoinsBack Casino Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5073,
+      "title": "CoinsBack Casino Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 59,
-      "desc": "CoinsBack Casino signup bonus: 2 SC, daily bonus: Up to 0.25 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 128,
+      "desc": "CoinsBack Casino sign-up offer: 2 SC, daily offer: Up to 0.25 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 133,
       "h1": [
-        "CoinsBack Casino bonus"
+        "CoinsBack Casino welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/coinsbackcasino.html",
@@ -1760,8 +2139,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "CoinsBack Casino Bonus: Signup & Daily Offer | Chump Change",
-        "description": "CoinsBack Casino signup bonus: 2 SC, daily bonus: Up to 0.25 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "CoinsBack Casino Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "CoinsBack Casino sign-up offer: 2 SC, daily offer: Up to 0.25 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/coinsbackcasino.html",
         "type": null
@@ -1775,22 +2154,22 @@
     {
       "url": "https://chumpchange.win/bonus/coinsroyale.html",
       "status": 200,
-      "bytes": 3278,
-      "title": "Coins Royale Bonus: Signup Offer | Chump Change",
+      "bytes": 4700,
+      "title": "Coins Royale Offer: Sign-Up Info | Chump Change",
       "title_len": 47,
-      "desc": "Coins Royale signup bonus: 1 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 96,
+      "desc": "Coins Royale sign-up offer: 1 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 101,
       "h1": [
-        "Coins Royale bonus"
+        "Coins Royale welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/coinsroyale.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Coins Royale Bonus: Signup Offer | Chump Change",
-        "description": "Coins Royale signup bonus: 1 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Coins Royale Offer: Sign-Up Info | Chump Change",
+        "description": "Coins Royale sign-up offer: 1 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/coinsroyale.html",
         "type": null
@@ -1804,13 +2183,13 @@
     {
       "url": "https://chumpchange.win/bonus/coinz.html",
       "status": 200,
-      "bytes": 3883,
-      "title": "Coinz Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 4849,
+      "title": "Coinz Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 48,
-      "desc": "Coinz signup bonus: 1 SC, daily bonus: Scratch card, to 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 125,
+      "desc": "Coinz sign-up offer: 1 SC, daily offer: Scratch card, to 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 130,
       "h1": [
-        "Coinz bonus"
+        "Coinz welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/coinz.html",
@@ -1818,8 +2197,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Coinz Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Coinz signup bonus: 1 SC, daily bonus: Scratch card, to 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Coinz Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Coinz sign-up offer: 1 SC, daily offer: Scratch card, to 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/coinz.html",
         "type": null
@@ -1833,13 +2212,13 @@
     {
       "url": "https://chumpchange.win/bonus/courtside.html",
       "status": 200,
-      "bytes": 4137,
-      "title": "Courtside Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5102,
+      "title": "Courtside Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 52,
-      "desc": "Courtside signup bonus: 1,000 Courtside Coins on signup, daily bonus: 1K coins if balance 0. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 156,
+      "desc": "Courtside sign-up offer: 1,000 Courtside Coins on signup, daily offer: 1K coins if balance 0. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 161,
       "h1": [
-        "Courtside bonus"
+        "Courtside welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/courtside.html",
@@ -1847,8 +2226,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Courtside Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Courtside signup bonus: 1,000 Courtside Coins on signup, daily bonus: 1K coins if balance 0. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Courtside Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Courtside sign-up offer: 1,000 Courtside Coins on signup, daily offer: 1K coins if balance 0. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/courtside.html",
         "type": null
@@ -1862,13 +2241,13 @@
     {
       "url": "https://chumpchange.win/bonus/crazycoins.html",
       "status": 200,
-      "bytes": 4048,
-      "title": "Crazy Coins Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5019,
+      "title": "Crazy Coins Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 54,
-      "desc": "Crazy Coins signup bonus: 1 SC, daily bonus: 0.5 SC → 2 SC streak. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 130,
+      "desc": "Crazy Coins sign-up offer: 1 SC, daily offer: 0.5 SC → 2 SC streak. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 135,
       "h1": [
-        "Crazy Coins bonus"
+        "Crazy Coins welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/crazycoins.html",
@@ -1876,8 +2255,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Crazy Coins Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Crazy Coins signup bonus: 1 SC, daily bonus: 0.5 SC → 2 SC streak. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Crazy Coins Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Crazy Coins sign-up offer: 1 SC, daily offer: 0.5 SC → 2 SC streak. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/crazycoins.html",
         "type": null
@@ -1891,22 +2270,22 @@
     {
       "url": "https://chumpchange.win/bonus/crowncoins.html",
       "status": 200,
-      "bytes": 3631,
-      "title": "Crown Coins Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5020,
+      "title": "Crown Coins Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 54,
-      "desc": "Crown Coins signup bonus: 2 SC, daily bonus: Streak, 2.8 SC/week. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 129,
+      "desc": "Crown Coins sign-up offer: 2 SC, daily offer: Streak, 2.8 SC/week. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 134,
       "h1": [
-        "Crown Coins bonus"
+        "Crown Coins welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/crowncoins.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Crown Coins Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Crown Coins signup bonus: 2 SC, daily bonus: Streak, 2.8 SC/week. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Crown Coins Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Crown Coins sign-up offer: 2 SC, daily offer: Streak, 2.8 SC/week. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/crowncoins.html",
         "type": null
@@ -1920,13 +2299,13 @@
     {
       "url": "https://chumpchange.win/bonus/dara.html",
       "status": 200,
-      "bytes": 3949,
-      "title": "Dara Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 4912,
+      "title": "Dara Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 47,
-      "desc": "Dara signup bonus: 2 SC, daily bonus: 0.5 SC + 1.5K GC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 119,
+      "desc": "Dara sign-up offer: 2 SC, daily offer: 0.5 SC + 1.5K GC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 124,
       "h1": [
-        "Dara bonus"
+        "Dara welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/dara.html",
@@ -1934,8 +2313,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Dara Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Dara signup bonus: 2 SC, daily bonus: 0.5 SC + 1.5K GC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Dara Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "Dara sign-up offer: 2 SC, daily offer: 0.5 SC + 1.5K GC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/dara.html",
         "type": null
@@ -1947,15 +2326,44 @@
       "imgs": 0
     },
     {
+      "url": "https://chumpchange.win/bonus/dealornodeal.html",
+      "status": 200,
+      "bytes": 5030,
+      "title": "Deal or No Deal Offer: Welcome Info | Chump Change",
+      "title_len": 50,
+      "desc": "Deal or No Deal check site for current offers. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 114,
+      "h1": [
+        "Deal or No Deal welcome offer"
+      ],
+      "h2": 3,
+      "canonical": "https://chumpchange.win/bonus/dealornodeal.html",
+      "lang": "en",
+      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "robots": null,
+      "og": {
+        "title": "Deal or No Deal Offer: Welcome Info | Chump Change",
+        "description": "Deal or No Deal check site for current offers. See redeem minimums, excluded states, and what to check first. 18+.",
+        "image": "https://chumpchange.win/assets/art-banner.jpg",
+        "url": "https://chumpchange.win/bonus/dealornodeal.html",
+        "type": null
+      },
+      "twitter_card": "summary_large_image",
+      "jsonld_types": [
+        "BreadcrumbList"
+      ],
+      "imgs": 0
+    },
+    {
       "url": "https://chumpchange.win/bonus/dimesweeps.html",
       "status": 200,
-      "bytes": 4091,
-      "title": "DimeSweeps Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5085,
+      "title": "DimeSweeps Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 53,
-      "desc": "DimeSweeps signup bonus: 1 SC, daily bonus: Wheel, up to 100 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 128,
+      "desc": "DimeSweeps sign-up offer: 1 SC, daily offer: Wheel, up to 100 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 133,
       "h1": [
-        "DimeSweeps bonus"
+        "DimeSweeps welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/dimesweeps.html",
@@ -1963,8 +2371,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "DimeSweeps Bonus: Signup & Daily Offer | Chump Change",
-        "description": "DimeSweeps signup bonus: 1 SC, daily bonus: Wheel, up to 100 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "DimeSweeps Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "DimeSweeps sign-up offer: 1 SC, daily offer: Wheel, up to 100 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/dimesweeps.html",
         "type": null
@@ -1978,13 +2386,13 @@
     {
       "url": "https://chumpchange.win/bonus/farmspins.html",
       "status": 200,
-      "bytes": 4284,
-      "title": "FarmSpins Bonus: Signup & Daily Offer | Chump Change",
+      "bytes": 5247,
+      "title": "FarmSpins Offer: Sign-Up & Daily Info | Chump Change",
       "title_len": 52,
-      "desc": "FarmSpins signup bonus: 1 SC, daily bonus: Scratch card, to 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 129,
+      "desc": "FarmSpins sign-up offer: 1 SC, daily offer: Scratch card, to 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 134,
       "h1": [
-        "FarmSpins bonus"
+        "FarmSpins welcome offer"
       ],
       "h2": 3,
       "canonical": "https://chumpchange.win/bonus/farmspins.html",
@@ -1992,8 +2400,8 @@
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "FarmSpins Bonus: Signup & Daily Offer | Chump Change",
-        "description": "FarmSpins signup bonus: 1 SC, daily bonus: Scratch card, to 2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "FarmSpins Offer: Sign-Up & Daily Info | Chump Change",
+        "description": "FarmSpins sign-up offer: 1 SC, daily offer: Scratch card, to 2 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/farmspins.html",
         "type": null
@@ -2007,227 +2415,24 @@
     {
       "url": "https://chumpchange.win/bonus/fliff.html",
       "status": 200,
-      "bytes": 3181,
-      "title": "Fliff Bonus: Signup Offer | Chump Change",
+      "bytes": 4596,
+      "title": "Fliff Offer: Sign-Up Info | Chump Change",
       "title_len": 40,
-      "desc": "Fliff signup bonus: 1 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 89,
+      "desc": "Fliff sign-up offer: 1 SC. See redeem minimums, excluded states, and what to check first. 18+.",
+      "desc_len": 94,
       "h1": [
-        "Fliff bonus"
+        "Fliff welcome offer"
       ],
-      "h2": 2,
+      "h2": 3,
       "canonical": "https://chumpchange.win/bonus/fliff.html",
       "lang": "en",
       "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
       "robots": null,
       "og": {
-        "title": "Fliff Bonus: Signup Offer | Chump Change",
-        "description": "Fliff signup bonus: 1 SC. See redeem minimums, who runs it, and what to check first. 18+.",
+        "title": "Fliff Offer: Sign-Up Info | Chump Change",
+        "description": "Fliff sign-up offer: 1 SC. See redeem minimums, excluded states, and what to check first. 18+.",
         "image": "https://chumpchange.win/assets/art-banner.jpg",
         "url": "https://chumpchange.win/bonus/fliff.html",
-        "type": null
-      },
-      "twitter_card": "summary_large_image",
-      "jsonld_types": [
-        "BreadcrumbList"
-      ],
-      "imgs": 0
-    },
-    {
-      "url": "https://chumpchange.win/bonus/fortunarush.html",
-      "status": 200,
-      "bytes": 4069,
-      "title": "FortunaRush Bonus: Signup & Daily Offer | Chump Change",
-      "title_len": 54,
-      "desc": "FortunaRush signup bonus: 1.2 SC, daily bonus: Streak up to 0.2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 131,
-      "h1": [
-        "FortunaRush bonus"
-      ],
-      "h2": 3,
-      "canonical": "https://chumpchange.win/bonus/fortunarush.html",
-      "lang": "en",
-      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
-      "robots": null,
-      "og": {
-        "title": "FortunaRush Bonus: Signup & Daily Offer | Chump Change",
-        "description": "FortunaRush signup bonus: 1.2 SC, daily bonus: Streak up to 0.2 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-        "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": "https://chumpchange.win/bonus/fortunarush.html",
-        "type": null
-      },
-      "twitter_card": "summary_large_image",
-      "jsonld_types": [
-        "BreadcrumbList"
-      ],
-      "imgs": 0
-    },
-    {
-      "url": "https://chumpchange.win/bonus/fortunepurple.html",
-      "status": 200,
-      "bytes": 3938,
-      "title": "FortunePurple Bonus: Daily Offer | Chump Change",
-      "title_len": 47,
-      "desc": "FortunePurple daily bonus: Streak up to 3 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 109,
-      "h1": [
-        "FortunePurple bonus"
-      ],
-      "h2": 3,
-      "canonical": "https://chumpchange.win/bonus/fortunepurple.html",
-      "lang": "en",
-      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
-      "robots": null,
-      "og": {
-        "title": "FortunePurple Bonus: Daily Offer | Chump Change",
-        "description": "FortunePurple daily bonus: Streak up to 3 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-        "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": "https://chumpchange.win/bonus/fortunepurple.html",
-        "type": null
-      },
-      "twitter_card": "summary_large_image",
-      "jsonld_types": [
-        "BreadcrumbList"
-      ],
-      "imgs": 0
-    },
-    {
-      "url": "https://chumpchange.win/bonus/fortunewins.html",
-      "status": 200,
-      "bytes": 4623,
-      "title": "Fortune Wins Bonus: Signup & Daily Offer | Chump Change",
-      "title_len": 55,
-      "desc": "Fortune Wins signup bonus: 630,000 GC + 1,000 FC (Day 1); 3M GC + 3K FC (Week 1) + 20 Free Spins, daily bonus: 50 FC + 150K GC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 191,
-      "h1": [
-        "Fortune Wins bonus"
-      ],
-      "h2": 3,
-      "canonical": "https://chumpchange.win/bonus/fortunewins.html",
-      "lang": "en",
-      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
-      "robots": null,
-      "og": {
-        "title": "Fortune Wins Bonus: Signup & Daily Offer | Chump Change",
-        "description": "Fortune Wins signup bonus: 630,000 GC + 1,000 FC (Day 1); 3M GC + 3K FC (Week 1) + 20 Free Spins, daily bonus: 50 FC + 150K GC. See redeem minimums, who runs it, and what to check first. 18+.",
-        "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": "https://chumpchange.win/bonus/fortunewins.html",
-        "type": null
-      },
-      "twitter_card": "summary_large_image",
-      "jsonld_types": [
-        "BreadcrumbList"
-      ],
-      "imgs": 0
-    },
-    {
-      "url": "https://chumpchange.win/bonus/globalpoker.html",
-      "status": 200,
-      "bytes": 3274,
-      "title": "Global Poker Bonus: Signup Offer | Chump Change",
-      "title_len": 47,
-      "desc": "Global Poker signup bonus: 5 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 96,
-      "h1": [
-        "Global Poker bonus"
-      ],
-      "h2": 2,
-      "canonical": "https://chumpchange.win/bonus/globalpoker.html",
-      "lang": "en",
-      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
-      "robots": null,
-      "og": {
-        "title": "Global Poker Bonus: Signup Offer | Chump Change",
-        "description": "Global Poker signup bonus: 5 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-        "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": "https://chumpchange.win/bonus/globalpoker.html",
-        "type": null
-      },
-      "twitter_card": "summary_large_image",
-      "jsonld_types": [
-        "BreadcrumbList"
-      ],
-      "imgs": 0
-    },
-    {
-      "url": "https://chumpchange.win/bonus/goldenhearts.html",
-      "status": 200,
-      "bytes": 3438,
-      "title": "Golden Hearts Bonus: Signup Offer | Chump Change",
-      "title_len": 48,
-      "desc": "Golden Hearts signup bonus: 2.5 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 99,
-      "h1": [
-        "Golden Hearts bonus"
-      ],
-      "h2": 2,
-      "canonical": "https://chumpchange.win/bonus/goldenhearts.html",
-      "lang": "en",
-      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
-      "robots": null,
-      "og": {
-        "title": "Golden Hearts Bonus: Signup Offer | Chump Change",
-        "description": "Golden Hearts signup bonus: 2.5 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-        "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": "https://chumpchange.win/bonus/goldenhearts.html",
-        "type": null
-      },
-      "twitter_card": "summary_large_image",
-      "jsonld_types": [
-        "BreadcrumbList"
-      ],
-      "imgs": 0
-    },
-    {
-      "url": "https://chumpchange.win/bonus/goldmachine.html",
-      "status": 200,
-      "bytes": 3278,
-      "title": "Gold Machine Bonus: Signup Offer | Chump Change",
-      "title_len": 47,
-      "desc": "Gold Machine signup bonus: 1 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 96,
-      "h1": [
-        "Gold Machine bonus"
-      ],
-      "h2": 2,
-      "canonical": "https://chumpchange.win/bonus/goldmachine.html",
-      "lang": "en",
-      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
-      "robots": null,
-      "og": {
-        "title": "Gold Machine Bonus: Signup Offer | Chump Change",
-        "description": "Gold Machine signup bonus: 1 SC. See redeem minimums, who runs it, and what to check first. 18+.",
-        "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": "https://chumpchange.win/bonus/goldmachine.html",
-        "type": null
-      },
-      "twitter_card": "summary_large_image",
-      "jsonld_types": [
-        "BreadcrumbList"
-      ],
-      "imgs": 0
-    },
-    {
-      "url": "https://chumpchange.win/bonus/hellomillions.html",
-      "status": 200,
-      "bytes": 4123,
-      "title": "HelloMillions Bonus: Signup & Daily Offer | Chump Change",
-      "title_len": 56,
-      "desc": "HelloMillions signup bonus: 2.5 SC, daily bonus: 0.2 SC + 1.5K GC. See redeem minimums, who runs it, and what to check first. 18+.",
-      "desc_len": 130,
-      "h1": [
-        "HelloMillions bonus"
-      ],
-      "h2": 3,
-      "canonical": "https://chumpchange.win/bonus/hellomillions.html",
-      "lang": "en",
-      "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
-      "robots": null,
-      "og": {
-        "title": "HelloMillions Bonus: Signup & Daily Offer | Chump Change",
-        "description": "HelloMillions signup bonus: 2.5 SC, daily bonus: 0.2 SC + 1.5K GC. See redeem minimums, who runs it, and what to check first. 18+.",
-        "image": "https://chumpchange.win/assets/art-banner.jpg",
-        "url": "https://chumpchange.win/bonus/hellomillions.html",
         "type": null
       },
       "twitter_card": "summary_large_image",
@@ -2241,96 +2446,96 @@
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html",
+      "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html",
       "problem": "Internal link is dead (404): https://chumpchange.win/bonus/casinos.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html"
+        "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html"
       ],
       "rank": 1
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/ace.html",
+      "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/mcluck.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/"
+        "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html"
       ],
       "rank": 2
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/, /bonus/chumba.html, /bonus/coinsbackcasino.html, /bonus/hellomillions.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/acebet.html",
+      "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/playfame.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/, /bonus/chumba.html, /bonus/coinsbackcasino.html, /bonus/hellomillions.html"
+        "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html"
       ],
       "rank": 3
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/acornfun.html",
+      "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/hellomillions.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/"
+        "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html"
       ],
       "rank": 4
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/americanluck.html",
+      "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinblitz.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/"
+        "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html"
       ],
       "rank": 5
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/, /bonus/bangcoins.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html",
+      "page": "/bonus/, /bonus/ace.html, /bonus/acornfun.html, /bonus/amazonjackpots.html, /bonus/americanluck.html",
       "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/baba.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/, /bonus/bangcoins.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
+        "/bonus/, /bonus/ace.html, /bonus/acornfun.html, /bonus/amazonjackpots.html, /bonus/americanluck.html"
       ],
       "rank": 6
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/bangcoins.html",
+      "page": "/bonus/, /bonus/ace.html, /bonus/acornfun.html, /bonus/amazonjackpots.html, /bonus/americanluck.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/cashoomo.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
+        "/bonus/, /bonus/ace.html, /bonus/acornfun.html, /bonus/amazonjackpots.html, /bonus/americanluck.html"
       ],
       "rank": 7
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/betr.html",
+      "page": "/bonus/, /bonus/cashoomo.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/bigpirate.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/"
+        "/bonus/, /bonus/cashoomo.html"
       ],
       "rank": 8
     },
@@ -2338,7 +2543,7 @@
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/bigpirate.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckybunny.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
@@ -2350,13 +2555,85 @@
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/blitzmania.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/splashcoins.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
       "rank": 10
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sweeeepus.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 11
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rolla.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
+      ],
+      "rank": 12
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/wowvegas.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
+      ],
+      "rank": 13
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/titantreasure.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 14
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/mrsmaple.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 15
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rainbetus.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/acebet.html, /bonus/chumba.html"
+      ],
+      "rank": 16
     },
     {
       "priority": "high",
@@ -2368,607 +2645,19 @@
       "pages": [
         "/bonus/, /bonus/baba.html, /bonus/casinio.html, /bonus/chipnwin.html, /bonus/cidercasino.html"
       ],
-      "rank": 11
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/chipnwin.html, /bonus/cidercasino.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/casinio.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/chipnwin.html, /bonus/cidercasino.html"
-      ],
-      "rank": 12
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/chanced.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 13
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/cidercasino.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/chipnwin.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/cidercasino.html"
-      ],
-      "rank": 14
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/acebet.html, /bonus/coinsbackcasino.html, /bonus/hellomillions.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/chumba.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/acebet.html, /bonus/coinsbackcasino.html, /bonus/hellomillions.html"
-      ],
-      "rank": 15
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/cidercasino.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
-      ],
-      "rank": 16
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/clubs.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
-      ],
       "rank": 17
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/coinsroyale.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/bracco.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
       "rank": 18
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/hellomillions.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/coinsbackcasino.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/hellomillions.html"
-      ],
-      "rank": 19
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/coinz.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 20
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/courtside.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 21
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/crazycoins.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 22
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/crowncoins.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 23
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/dara.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 24
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/bangcoins.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/dimesweeps.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/bangcoins.html"
-      ],
-      "rank": 25
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/farmspins.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 26
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/fliff.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 27
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/fortunarush.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 28
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/fortunewins.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 29
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/fortunepurple.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 30
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/globalpoker.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 31
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/goldmachine.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 32
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/goldenhearts.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 33
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/coinsbackcasino.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/hellomillions.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/coinsbackcasino.html"
-      ],
-      "rank": 34
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/high5.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 35
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/jackpotdaily.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 36
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/jackpotgo.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 37
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/jackpota.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 38
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/jollysweeps.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 39
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/joya.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 40
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/coinsbackcasino.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/legendz.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/acebet.html, /bonus/chumba.html, /bonus/coinsbackcasino.html"
-      ],
-      "rank": 41
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/lonestar.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/acebet.html, /bonus/chumba.html"
-      ],
-      "rank": 42
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckparty.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 43
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckybitsvegas.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 44
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckylandcasino.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/acebet.html, /bonus/chumba.html"
-      ],
-      "rank": 45
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckyrush.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 46
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/lunaland.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 47
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/hellomillions.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/mcluck.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/hellomillions.html"
-      ],
-      "rank": 48
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/megabonanza.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 49
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/modo.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 50
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/mojogo.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 51
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/moozi.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 52
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/myprize.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 53
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/newluck.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 54
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/novig.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 55
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/onyxodds.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 56
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/peakplay.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 57
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/pickem.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 58
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/hellomillions.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/playfame.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/hellomillions.html"
-      ],
-      "rank": 59
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/pulsz.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 60
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/pulszbingo.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 61
     },
     {
       "priority": "high",
@@ -2980,247 +2669,187 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 62
+      "rank": 19
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rainbetus.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rollza.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 63
+      "rank": 20
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/realprize.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/amazonjackpots.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 64
+      "rank": 21
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rebet.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/bigshotgames.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 65
+      "rank": 22
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/retrowins.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/dealornodeal.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 66
+      "rank": 23
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/richsweeps.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinfinite.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 67
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/coinsbackcasino.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rolla.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/coinsbackcasino.html"
-      ],
-      "rank": 68
+      "rank": 24
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rubysweeps.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinsly.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 69
+      "rank": 25
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/runeriches.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/zonko.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 70
+      "rank": 26
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/scrooge.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/betzy.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 71
+      "rank": 27
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sheesh.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckybuddha.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 72
+      "rank": 28
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/fortunewins.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
+      ],
+      "rank": 29
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/shuffle.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckyme.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 73
+      "rank": 30
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/upup.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chipnwin.html"
+      ],
+      "rank": 31
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sidepot.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/winera.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
         "/bonus/"
       ],
-      "rank": 74
+      "rank": 32
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/slothub.html",
+      "page": "/bonus/, /bonus/baba.html, /bonus/cardcrush.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/stackr.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/"
+        "/bonus/, /bonus/baba.html, /bonus/cardcrush.html"
       ],
-      "rank": 75
+      "rank": 33
     },
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sorceryreels.html",
+      "page": "/bonus/, /bonus/acebet.html, /bonus/chumba.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/zula.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/"
+        "/bonus/, /bonus/acebet.html, /bonus/chumba.html"
       ],
-      "rank": 76
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/speedsweeps.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
-      ],
-      "rank": 77
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/hellomillions.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinblitz.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/hellomillions.html"
-      ],
-      "rank": 78
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spindoo.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 79
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinpals.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 80
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinquest.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 81
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinsaga.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 82
+      "rank": 34
     },
     {
       "priority": "high",
@@ -3232,163 +2861,7 @@
       "pages": [
         "/bonus/"
       ],
-      "rank": 83
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spree.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 84
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/stackr.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 85
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sweepsroyal.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
-      ],
-      "rank": 86
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sweepstakescasino.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
-      ],
-      "rank": 87
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sweetsweeps.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 88
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/taosweeps.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 89
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/thrillcoins.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
-      ],
-      "rank": 90
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/thrillz.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 91
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/upup.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 92
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/vegasbuilder.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 93
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/victoryrush.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 94
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/winbonanza.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/"
-      ],
-      "rank": 95
-    },
-    {
-      "priority": "high",
-      "area": "Broken links",
-      "page": "/bonus/, /bonus/coinsbackcasino.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/wowvegas.html",
-      "fix": "Fix or remove the link.",
-      "detail": null,
-      "pages": [
-        "/bonus/, /bonus/coinsbackcasino.html"
-      ],
-      "rank": 96
+      "rank": 35
     },
     {
       "priority": "high",
@@ -3400,13 +2873,745 @@
       "pages": [
         "/bonus/"
       ],
+      "rank": 36
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/americanluck.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 37
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckparty.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 38
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/reelzappy.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 39
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/acebet.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 40
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/dimesweeps.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/bangcoins.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/dimesweeps.html"
+      ],
+      "rank": 41
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/farmspins.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 42
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/goldenhearts.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 43
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/lonestar.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 44
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/modo.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 45
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/myprize.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 46
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/newluck.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 47
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/realprize.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 48
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/speedsweeps.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
+      ],
+      "rank": 49
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinquest.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 50
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/thrillcoins.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
+      ],
+      "rank": 51
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/ace.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 52
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/acornfun.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 53
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/betr.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 54
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/blitzmania.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 55
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/casinio.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 56
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/chanced.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 57
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/chipnwin.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 58
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/chumba.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 59
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/cidercasino.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 60
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/clubs.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 61
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/coinsroyale.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 62
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/coinsbackcasino.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 63
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/coinz.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 64
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/courtside.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 65
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/crazycoins.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 66
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/crowncoins.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 67
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/dara.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 68
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/bangcoins.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/dimesweeps.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/bangcoins.html"
+      ],
+      "rank": 69
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/fliff.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 70
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/fortunarush.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 71
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/fortunepurple.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 72
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/globalpoker.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 73
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/goldmachine.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 74
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/high5.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 75
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/jackpotdaily.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 76
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/jackpotgo.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 77
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/jackpota.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 78
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/jollysweeps.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 79
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/joya.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 80
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/legendz.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 81
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckybitsvegas.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 82
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckylandcasino.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 83
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/luckyrush.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 84
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/lunaland.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 85
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/megabonanza.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 86
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/mojogo.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 87
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/moozi.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 88
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/novig.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 89
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/onyxodds.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 90
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/peakplay.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 91
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/pickem.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 92
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/pulsz.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 93
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/pulszbingo.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 94
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rebet.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 95
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/retrowins.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 96
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/richsweeps.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
       "rank": 97
     },
     {
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/yayz.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/rubysweeps.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
@@ -3418,7 +3623,7 @@
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/yotta.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/runeriches.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
@@ -3430,7 +3635,7 @@
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/zula.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/scrooge.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
@@ -3442,7 +3647,7 @@
       "priority": "high",
       "area": "Broken links",
       "page": "/bonus/",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/zumbacards.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sheesh.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
@@ -3453,98 +3658,326 @@
     {
       "priority": "high",
       "area": "Broken links",
-      "page": "/bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html, /bonus/baba.html",
-      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/shuffle.html",
       "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html, /bonus/baba.html"
+        "/bonus/"
       ],
       "rank": 102
     },
     {
-      "priority": "medium",
-      "area": "Headings",
-      "page": "/bonus/ace.html",
-      "problem": "The <h1> is just “Ace bonus” — no keyword in it",
-      "fix": "Put real words in the H1 (e.g. “Free Sweeps Coins: 67 Sweepstakes Casinos That Pay You to Sign Up”). Keep the neon logo as a styled span if you like the look.",
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sidepot.html",
+      "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/ace.html"
+        "/bonus/"
       ],
       "rank": 103
     },
     {
-      "priority": "medium",
-      "area": "Headings",
-      "page": "/bonus/baba.html",
-      "problem": "The <h1> is just “Baba bonus” — no keyword in it",
-      "fix": "Put real words in the H1 (e.g. “Free Sweeps Coins: 67 Sweepstakes Casinos That Pay You to Sign Up”). Keep the neon logo as a styled span if you like the look.",
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/slothub.html",
+      "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/baba.html"
+        "/bonus/"
       ],
       "rank": 104
     },
     {
-      "priority": "medium",
-      "area": "Headings",
-      "page": "/bonus/betr.html",
-      "problem": "The <h1> is just “Betr bonus” — no keyword in it",
-      "fix": "Put real words in the H1 (e.g. “Free Sweeps Coins: 67 Sweepstakes Casinos That Pay You to Sign Up”). Keep the neon logo as a styled span if you like the look.",
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sorceryreels.html",
+      "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/betr.html"
+        "/bonus/"
       ],
       "rank": 105
     },
     {
-      "priority": "medium",
-      "area": "Headings",
-      "page": "/bonus/clubs.html",
-      "problem": "The <h1> is just “Clubs bonus” — no keyword in it",
-      "fix": "Put real words in the H1 (e.g. “Free Sweeps Coins: 67 Sweepstakes Casinos That Pay You to Sign Up”). Keep the neon logo as a styled span if you like the look.",
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spindoo.html",
+      "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/clubs.html"
+        "/bonus/"
       ],
       "rank": 106
     },
     {
-      "priority": "medium",
-      "area": "Headings",
-      "page": "/bonus/coinz.html",
-      "problem": "The <h1> is just “Coinz bonus” — no keyword in it",
-      "fix": "Put real words in the H1 (e.g. “Free Sweeps Coins: 67 Sweepstakes Casinos That Pay You to Sign Up”). Keep the neon logo as a styled span if you like the look.",
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinpals.html",
+      "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/coinz.html"
+        "/bonus/"
       ],
       "rank": 107
     },
     {
-      "priority": "medium",
-      "area": "Headings",
-      "page": "/bonus/dara.html",
-      "problem": "The <h1> is just “Dara bonus” — no keyword in it",
-      "fix": "Put real words in the H1 (e.g. “Free Sweeps Coins: 67 Sweepstakes Casinos That Pay You to Sign Up”). Keep the neon logo as a styled span if you like the look.",
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spinsaga.html",
+      "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/dara.html"
+        "/bonus/"
       ],
       "rank": 108
     },
     {
-      "priority": "medium",
-      "area": "Headings",
-      "page": "/bonus/fliff.html",
-      "problem": "The <h1> is just “Fliff bonus” — no keyword in it",
-      "fix": "Put real words in the H1 (e.g. “Free Sweeps Coins: 67 Sweepstakes Casinos That Pay You to Sign Up”). Keep the neon logo as a styled span if you like the look.",
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/spree.html",
+      "fix": "Fix or remove the link.",
       "detail": null,
       "pages": [
-        "/bonus/fliff.html"
+        "/bonus/"
       ],
       "rank": 109
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sweepsroyal.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
+      ],
+      "rank": 110
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sweepstakescasino.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/, /bonus/bangcoins.html, /bonus/dimesweeps.html"
+      ],
+      "rank": 111
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/sweetsweeps.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 112
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/taosweeps.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 113
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/thrillz.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 114
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/vegasbuilder.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 115
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/victoryrush.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 116
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/winbonanza.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 117
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/yayz.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 118
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/yotta.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 119
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/zumbacards.html",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/"
+      ],
+      "rank": 120
+    },
+    {
+      "priority": "high",
+      "area": "Broken links",
+      "page": "/bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html, /bonus/americanluck.html",
+      "problem": "Internal link is dead (404): https://chumpchange.win/bonus/bonus/",
+      "fix": "Fix or remove the link.",
+      "detail": null,
+      "pages": [
+        "/bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html, /bonus/americanluck.html"
+      ],
+      "rank": 121
+    },
+    {
+      "priority": "medium",
+      "area": "Titles",
+      "page": "/casinos.html",
+      "problem": "Title is 61 chars (Google cuts off ~60): “Social Games Directory: Sign-Up & Daily Offers | Chump Change”",
+      "fix": "Trim to 30-60 characters and put the keyword first.",
+      "detail": null,
+      "pages": [
+        "/casinos.html"
+      ],
+      "rank": 122
+    },
+    {
+      "priority": "medium",
+      "area": "Titles",
+      "page": "/school.html",
+      "problem": "Title is 63 chars (Google cuts off ~60): “Rookie School: How Social Sweepstakes Games Work | Chump Change”",
+      "fix": "Trim to 30-60 characters and put the keyword first.",
+      "detail": null,
+      "pages": [
+        "/school.html"
+      ],
+      "rank": 123
+    },
+    {
+      "priority": "medium",
+      "area": "Broken links",
+      "page": "/bonus-links.html",
+      "problem": "Outbound link is dead (404): https://track.zulacasino.fun/click?o=3&a=102659",
+      "fix": "Fix or remove the link. If it's a casino, check whether it shut down or moved and update common.js.",
+      "detail": null,
+      "pages": [
+        "/bonus-links.html"
+      ],
+      "rank": 124
+    },
+    {
+      "priority": "medium",
+      "area": "Broken links",
+      "page": "/bonus-links.html",
+      "problem": "Outbound link is dead (404): https://track.yaycasino.fun/click?o=5&a=102659",
+      "fix": "Fix or remove the link. If it's a casino, check whether it shut down or moved and update common.js.",
+      "detail": null,
+      "pages": [
+        "/bonus-links.html"
+      ],
+      "rank": 125
+    },
+    {
+      "priority": "medium",
+      "area": "Broken links",
+      "page": "/bonus-links.html",
+      "problem": "Outbound link is dead (404): https://track.fortunecoins.fun/click?o=11&a=102659",
+      "fix": "Fix or remove the link. If it's a casino, check whether it shut down or moved and update common.js.",
+      "detail": null,
+      "pages": [
+        "/bonus-links.html"
+      ],
+      "rank": 126
+    },
+    {
+      "priority": "medium",
+      "area": "Broken links",
+      "page": "/bonus-links.html",
+      "problem": "Outbound link is dead (404): https://track.luckparty.com/click?o=8&a=102659",
+      "fix": "Fix or remove the link. If it's a casino, check whether it shut down or moved and update common.js.",
+      "detail": null,
+      "pages": [
+        "/bonus-links.html"
+      ],
+      "rank": 127
+    },
+    {
+      "priority": "medium",
+      "area": "Broken links",
+      "page": "/bonus/acebet.html",
+      "problem": "Outbound link is dead (500): https://acebet.cc/welcome/r/chumpchange",
+      "fix": "Fix or remove the link. If it's a casino, check whether it shut down or moved and update common.js.",
+      "detail": null,
+      "pages": [
+        "/bonus/acebet.html"
+      ],
+      "rank": 128
     },
     {
       "priority": "medium",
@@ -3556,19 +3989,7 @@
       "pages": [
         "/bonus/americanluck.html"
       ],
-      "rank": 110
-    },
-    {
-      "priority": "medium",
-      "area": "Broken links",
-      "page": "/bonus/fortunewins.html",
-      "problem": "Outbound link is dead (404): https://track.fortunecoins.fun/click?o=1&a=102659&c=16",
-      "fix": "Fix or remove the link. If it's a casino, check whether it shut down or moved and update common.js.",
-      "detail": null,
-      "pages": [
-        "/bonus/fortunewins.html"
-      ],
-      "rank": 111
+      "rank": 129
     },
     {
       "priority": "low",
@@ -3581,39 +4002,57 @@
         "/casinos.html",
         "/bonus/"
       ],
-      "rank": 112
+      "rank": 130
     },
     {
       "priority": "low",
       "area": "Meta description",
-      "page": "/bonus/fortunewins.html",
-      "problem": "Meta description is 191 chars (cut off after ~160)",
+      "page": "/",
+      "problem": "Meta description is 163 chars (cut off after ~160)",
       "fix": "Trim to 70-160 characters.",
       "detail": null,
       "pages": [
-        "/bonus/fortunewins.html"
+        "/"
       ],
-      "rank": 113
+      "rank": 131
+    },
+    {
+      "priority": "low",
+      "area": "Meta description",
+      "page": "/bonus/courtside.html",
+      "problem": "Meta description is 161 chars (cut off after ~160)",
+      "fix": "Trim to 70-160 characters.",
+      "detail": null,
+      "pages": [
+        "/bonus/courtside.html"
+      ],
+      "rank": 132
     },
     {
       "priority": "low",
       "area": "Social tags",
-      "page": "/bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/americanluck.html, /bonus/baba.html, /bonus/bangcoins.html, /bonus/betr.html, /bonus/bigpirate.html, /bonus/blitzmania.html, /bonus/cardcrush.html, /bonus/casinio.html, /bonus/chanced.html, /bonus/chipnwin.html, /bonus/chumba.html, /bonus/cidercasino.html, /bonus/clubs.html, /bonus/coinsbackcasino.html, /bonus/coinsroyale.html, /bonus/coinz.html, /bonus/courtside.html, /bonus/crazycoins.html, /bonus/crowncoins.html, /bonus/dara.html, /bonus/dimesweeps.html, /bonus/farmspins.html, /bonus/fliff.html, /bonus/fortunarush.html, /bonus/fortunepurple.html, /bonus/fortunewins.html, /bonus/globalpoker.html, /bonus/goldenhearts.html, /bonus/goldmachine.html, /bonus/hellomillions.html",
+      "page": "/bonus-links.html, /bonus/, /bonus/ace.html, /bonus/acebet.html, /bonus/acornfun.html, /bonus/amazonjackpots.html, /bonus/americanluck.html, /bonus/baba.html, /bonus/bangcoins.html, /bonus/betr.html, /bonus/betzy.html, /bonus/bigpirate.html, /bonus/bigshotgames.html, /bonus/blitzmania.html, /bonus/bracco.html, /bonus/cardcrush.html, /bonus/cashoomo.html, /bonus/casinio.html, /bonus/chanced.html, /bonus/chipnwin.html, /bonus/chumba.html, /bonus/cidercasino.html, /bonus/clubs.html, /bonus/coinsbackcasino.html, /bonus/coinsroyale.html, /bonus/coinz.html, /bonus/courtside.html, /bonus/crazycoins.html, /bonus/crowncoins.html, /bonus/dara.html, /bonus/dealornodeal.html, /bonus/dimesweeps.html, /bonus/farmspins.html, /bonus/fliff.html",
       "problem": "Missing Open Graph tags: og:type",
       "fix": "Add the missing og: tags so Facebook/X previews look right.",
       "detail": null,
       "pages": [
+        "/bonus-links.html",
         "/bonus/",
         "/bonus/ace.html",
         "/bonus/acebet.html",
         "/bonus/acornfun.html",
+        "/bonus/amazonjackpots.html",
         "/bonus/americanluck.html",
         "/bonus/baba.html",
         "/bonus/bangcoins.html",
         "/bonus/betr.html",
+        "/bonus/betzy.html",
         "/bonus/bigpirate.html",
+        "/bonus/bigshotgames.html",
         "/bonus/blitzmania.html",
+        "/bonus/bracco.html",
         "/bonus/cardcrush.html",
+        "/bonus/cashoomo.html",
         "/bonus/casinio.html",
         "/bonus/chanced.html",
         "/bonus/chipnwin.html",
@@ -3627,18 +4066,12 @@
         "/bonus/crazycoins.html",
         "/bonus/crowncoins.html",
         "/bonus/dara.html",
+        "/bonus/dealornodeal.html",
         "/bonus/dimesweeps.html",
         "/bonus/farmspins.html",
-        "/bonus/fliff.html",
-        "/bonus/fortunarush.html",
-        "/bonus/fortunepurple.html",
-        "/bonus/fortunewins.html",
-        "/bonus/globalpoker.html",
-        "/bonus/goldenhearts.html",
-        "/bonus/goldmachine.html",
-        "/bonus/hellomillions.html"
+        "/bonus/fliff.html"
       ],
-      "rank": 114
+      "rank": 133
     }
   ],
   "note": "The site builds most casino cards with JavaScript, so this audit reads the raw HTML (what Google sees first) plus the casino links in common.js."
