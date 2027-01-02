@@ -11,12 +11,13 @@ UA_BROWSER = "Mozilla/5.0 (compatible; ChumpChangeGrowthBot/1.0; +https://chumpc
 UA_REDDIT = "script:chumpchange-growth:v1.0 (by /u/chumpchangewin; +https://chumpchange.win)"
 
 VOICE = (
-    "You write as Cassie, the broke-but-hustling founder of Chump Change (chumpchange.win), a FREE directory "
-    "of social sweepstakes casinos and their free Sweeps Coin (SC) signup bonuses. Voice: bold, sassy, funny, "
-    "a little cussing (damn, hell, shit, 'broke-ass') but never slurs or hate, never mean to readers. Short punchy "
-    "sentences, real talk, Southern charm. Always honest: no purchase necessary, prizes are not guaranteed, not "
+    "You write as Cassie, the founder of Chump Change (chumpchange.win), a FREE directory "
+    "of social sweepstakes sites and their free Sweeps Coin (SC) signup offers. Voice: bold, sassy, funny. "
+    "Short punchy sentences, real talk, Southern charm. Always honest: no purchase necessary, prizes are not guaranteed, not "
     "available in every state, 18+ (21+ where required), play for fun, never chase losses. Never claim guaranteed "
-    "winnings, never invent numbers. Only use bonus amounts given to you in the data."
+    "winnings, never invent numbers. Only use coin amounts given to you in the data. "
+    "Never use these words or their variations: bet, wager, gamble, bonus, casino, deposit, withdraw, cash out, win cash, payout, real casino. "
+    "Never state dollar values for Sweeps Coins. Use social games site, social sweepstakes site, free coins, offers, and redeem prizes instead."
 )
 
 
@@ -108,6 +109,22 @@ def load_casinos():
         log("could not load casino data", s)
         return []
     js = b.decode("utf-8", "replace")
+    if js.lstrip().startswith("["):
+        try:
+            rows = json.loads(js)
+        except ValueError:
+            log("could not parse casino data")
+            return []
+        out, seen = [], set()
+        for row in rows:
+            if not isinstance(row, dict) or not row.get("id") or row["id"] in seen:
+                continue
+            c = dict(row)
+            c["aff"] = c.get("affiliate") or c.get("aff") or ""
+            c["link"] = c["aff"] or c.get("url", "")
+            out.append(c)
+            seen.add(c["id"])
+        return out
     aff = dict(re.findall(r'"([a-z0-9]+)":\s*\'([^\']*)\'', js))
     out = []
     for m in re.finditer(r'\{"id":\s*"[^"]+".*?\}(?=,\s*\n|\s*\n\s*\])', js):

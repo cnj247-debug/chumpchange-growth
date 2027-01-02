@@ -5,7 +5,7 @@
   "growth_repo": "chumpchange-growth",
   "live_repo": "ChumpChange",
   "live_branch": "main",
-  "casino_data_url": "https://chumpchange.win/common.js",
+  "casino_data_url": "https://chumpchange.win/data/casinos.json",
   "facebook_page": "",
   "subreddits": [
     "SweepstakesCasino",

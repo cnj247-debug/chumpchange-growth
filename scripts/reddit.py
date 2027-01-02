@@ -3,6 +3,7 @@ Finds questions where the Chump Change directory genuinely helps and drafts a
 reply for Cassie to post BY HAND. This script never posts anything."""
 import json, re, time, base64, urllib.parse, xml.etree.ElementTree as ET, datetime
 from common import *
+from wording import clean_copy, brand_names
 
 QUESTION = re.compile(r"\?|^(is|are|any|which|what|how|where|who|does|do|can|should|best|recommend|looking for|need|help)\b|\b(recommend|suggestions?|worth it|legit|any good)\b", re.I)
 RELEVANT = re.compile(r"sweep|social casino|free sc|\bsc\b|gold coins|no deposit|signup bonus|sign up bonus|redeem|chumba|pulsz|stake\.us|mcluck|wow vegas|crown coins|myprize|modo|zula|sportzino|luckyland|realprize|fortune|spinquest|lonestar|legendz", re.I)
@@ -20,12 +21,12 @@ def classify(t):
 
 
 TEMPLATES = {
-    "legit": "Real talk: the ones I trust are the ones with a clear sweepstakes rules page, a US/registered company behind them, and actual redemption proof from players. I keep a free list of 67 sweeps casinos with who owns each one, min redemption, and how fast they pay: https://chumpchange.win/casinos.html (it's my site, no purchase needed for any of it). Whatever you pick, do KYC early so your first redeem isn't a damn waiting game.",
-    "redeem": "Most sweeps casinos make you verify ID (KYC) before your first redemption, and the minimum is usually 50-100 SC for cash. Do the verification BEFORE you hit the minimum so you're not stuck waiting. I track min redemption + payout speed for each site here if it helps: https://chumpchange.win/casinos.html (my site, free, no signup).",
-    "nodeposit": "You don't have to spend a dime: almost every sweeps casino gives free SC just for signing up + daily login bonuses, and they all have a free mail-in (AMOE) option by law. I keep a free list of the no-deposit signup bonuses, sorted by how much free SC you get: https://chumpchange.win/casinos.html (full disclosure, it's my site; some links are referrals). Stack the free ones and never chase losses.",
-    "list": "Depends what you care about: free SC on signup, fast redemptions, or daily bonuses. I made a free directory of 67 sweeps casinos you can sort by free SC and rating: https://chumpchange.win/casinos.html (my site, some links are referrals, nothing to buy). Check the restricted-states list before you sign up anywhere.",
-    "legal": "Sweeps casinos are legal in most states because no purchase is necessary, but a bunch of states block them (CA, NY, NJ, MI, WA, NV, ID, MT, CT and more, and the list keeps changing). Each site's terms list the restricted states. I keep a running list on https://chumpchange.win/learn.html (my site, free). Double check the casino's own rules before you play.",
-    "general": "If you're into sweeps casinos, I keep a free list of 67 of them with their no-deposit signup bonuses, min redemption and payout speed: https://chumpchange.win/casinos.html (my site, some links are referrals, nothing to buy). Hope it helps!",
+    "legit": "I'd start with the official sweepstakes rules to see who runs a site and how to redeem prizes. I keep a free directory of social sweepstakes sites here: https://chumpchange.win/casinos.html (it's my site). Check your state's eligibility and verify your ID early.",
+    "redeem": "Some social sweepstakes sites ask you to verify your ID before your first prize redemption. Check the site's official rules for the minimum and the playthrough requirements. I list those details where available here: https://chumpchange.win/casinos.html (my free site, some links are referrals).",
+    "nodeposit": "You don't have to buy anything to get Sweeps Coins. Look for free sign-up offers, daily login rewards, and mail-in requests in each site's official rules. I keep a free list of offers here: https://chumpchange.win/casinos.html (full disclosure, it's my site and some links are referrals).",
+    "list": "It depends on whether you're looking for free coins on sign-up or daily rewards. I made a free directory of social sweepstakes sites: https://chumpchange.win/casinos.html (my site, some links are referrals). Check the restricted states before you sign up.",
+    "legal": "Social sweepstakes rules depend on your state, and each site has its own restricted states. Read the official terms and check your age eligibility before signing up. Here's a beginner guide: https://chumpchange.win/school.html (my free site).",
+    "general": "If you're looking for social sweepstakes sites, I keep a free list of their sign-up offers and prize redemption details: https://chumpchange.win/casinos.html (my site, some links are referrals). No purchase necessary.",
 }
 
 
@@ -150,8 +151,9 @@ def main():
             try:
                 threads[int(r["i"])]["reply"] = r["reply"]; used_ai = True
             except Exception: pass
+    names = brand_names(load_casinos()) if threads else []
     for t in threads:
-        t.setdefault("reply", TEMPLATES[t["type"]])
+        t["reply"] = clean_copy(t.get("reply") or TEMPLATES[t["type"]], names)
 
     status = "ok" if ok_calls else "blocked"
     out = {"generated": now_iso(), "status": status, "mode": rd.mode, "calls": calls, "ok_calls": ok_calls,
